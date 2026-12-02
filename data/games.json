@@ -272,6 +272,14 @@
     "link": "sanguozhi-strategy-hkmo.html"
   },
   {
+    "name": "三國志・戰棋版 港澳服登入儲值",
+    "image": "/images/sangokushi-senkiban-hk.webp",
+    "region": "hkmo",
+    "hot": true,
+    "order": 2,
+    "link": "sangokushi-senkiban-hk.html"
+  },
+  {
     "name": "無畏契約：源能行動 陸服",
     "image": "/images/fearless-covenant-cn.webp",
     "region": "cn",
