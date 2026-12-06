@@ -1,0 +1,115 @@
+/* wow.uiduid.com layout + WoW gold palette (prebuilt Tailwind lacks these). */
+
+:root,:host{
+  --color-brand-50:#FBF6E8;
+  --color-brand-100:#F5E6C0;
+  --color-brand-200:#E8D08A;
+  --color-brand-500:#C89B3C;
+  --color-brand-600:#A87B2A;
+  --color-brand-700:#8B6914;
+  --color-brand-800:#6B4F0E;
+  --color-brand-900:#1A1208;
+}
+
+.bg-page{background-color:#f7f3ea}
+.-top-1\.5{top:-0.375rem}
+.-left-1\.5{left:-0.375rem}
+.mt-0\.5{margin-top:0.125rem}
+.text-\[11px\]{font-size:11px;line-height:1}
+
+a.site-brand{
+  display:flex;min-width:0;align-items:center;gap:0.5rem;
+  flex:1 1 auto;margin-right:0.5rem;overflow:hidden;
+}
+.site-brand-logo{
+  display:block;height:26px;width:auto;max-height:26px;
+  flex-shrink:0;object-fit:contain;
+}
+.site-brand-text{
+  display:flex;min-width:0;flex-direction:column;justify-content:center;
+  gap:0.05rem;line-height:1.15;
+}
+.site-brand-name,.site-brand-product{
+  display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  font-size:0.8125rem;font-weight:700;color:#18181b;
+}
+@media (min-width:640px){
+  .site-brand-text{flex-direction:row;align-items:baseline;gap:0.4rem}
+  .site-brand-name,.site-brand-product{
+    font-size:1.125rem;overflow:visible;text-overflow:clip;
+  }
+}
+
+.bg-hero{
+  background-color:#1A1208 !important;
+  background-image:
+    radial-gradient(60% 80% at 85% 0%, rgba(248,183,0,.28), transparent 60%),
+    radial-gradient(55% 75% at 0% 100%, rgba(200,155,60,.35), transparent 60%),
+    linear-gradient(135deg, #2a1c0c 0%, #1A1208 45%, #0d0904 100%) !important;
+  color:#F5F0E6;
+}
+
+.bg-brand-gradient{
+  background-image:linear-gradient(135deg,#F8B700,#C89B3C 55%,#A87B2A) !important;
+}
+
+.glass-card{
+  -webkit-backdrop-filter:blur(14px) saturate(150%);
+  backdrop-filter:blur(14px) saturate(150%);
+  background:linear-gradient(135deg, rgba(255,255,255,.72), rgba(255,250,240,.55)) !important;
+  border:1px solid rgba(255,255,255,.7) !important;
+  box-shadow:0 10px 30px rgba(200,155,60,.12), inset 0 1px rgba(255,255,255,.65) !important;
+}
+
+.card-face-us{
+  background:linear-gradient(145deg, #3a2a14 0%, #C89B3C 42%, #F8B700 72%, #6B4F0E 100%);
+}
+.card-face-eu{
+  background:linear-gradient(145deg, #1e1628 0%, #5c3d1e 38%, #C89B3C 68%, #2a1c0c 100%);
+}
+
+footer.site-footer{
+  background-color:#1e2a5a;
+  background-image:none;
+  color:rgba(255,255,255,.8);
+}
+footer.site-footer a{color:rgba(255,255,255,.75)}
+footer.site-footer a:hover{color:#fff}
+footer.site-footer .site-footer-copy,
+footer.site-footer .site-footer-copy p{color:rgba(255,255,255,.55)}
+
+.text-brand-700{color:#8B6914 !important}
+.text-brand-600{color:#A87B2A !important}
+.text-brand-800{color:#6B4F0E !important}
+.bg-brand-50{background-color:#FBF6E8 !important}
+.bg-brand-100{background-color:#F5E6C0 !important}
+.bg-brand-500{background-color:#C89B3C !important}
+.bg-brand-600{background-color:#A87B2A !important}
+.hover\:bg-brand-50:hover{background-color:#FBF6E8 !important}
+.hover\:bg-brand-100:hover{background-color:#F5E6C0 !important}
+.hover\:bg-brand-600:hover{background-color:#A87B2A !important}
+.hover\:text-brand-700:hover{color:#8B6914 !important}
+.ring-brand-100{--tw-ring-color:#F5E6C0}
+.ring-brand-200{--tw-ring-color:#E8D08A}
+.border-brand-100{border-color:#F5E6C0 !important}
+.border-brand-200{border-color:#E8D08A !important}
+#summary-bar{box-shadow:0 -8px 28px rgba(200,155,60,.14) !important}
+
+/* soft brand-50/60 used on steps */
+.bg-brand-50\/60{background-color:rgba(251,246,232,.6) !important}
+
+/* utilities referenced by HTML that may be missing/escaped wrongly above */
+.-top-1\.5 { top: -0.375rem; }
+.-left-1\.5 { left: -0.375rem; }
+.mt-0\.5 { margin-top: 0.125rem; }
+.text-\[11px\] { font-size: 11px; line-height: 1; }
+.bg-brand-50\/60 { background-color: rgba(251, 246, 232, 0.6) !important; }
+
+.hero-card-face{
+  background:#1A1208;
+  color:#F8B700;
+  box-shadow:0 20px 40px rgba(0,0,0,.35);
+  outline:1px solid rgba(200,155,60,.7);
+}
+.hero-card-gold{color:#F8B700}
+.hero-card-muted{color:#F5E6C0}
