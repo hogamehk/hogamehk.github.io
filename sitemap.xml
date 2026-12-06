@@ -775,4 +775,34 @@
     <lastmod>2026-12-06</lastmod>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://uiduid.com/dlpay.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://uiduid.com/dlpay/faq/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uiduid.com/dlpay/contact/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uiduid.com/dlpay/terms/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uiduid.com/dlpay/privacy/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://uiduid.com/dlpay/inquiry/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.4</priority>
+  </url>
 </urlset>
