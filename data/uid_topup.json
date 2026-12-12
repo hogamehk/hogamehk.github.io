@@ -15,6 +15,14 @@
     "order": 1,
     "link": "genshin-hktw-uid.html"
   },
+    {
+    "name": "bigo-live",
+    "image": "/images/buy-bigo-live.webp",
+    "region": "global",
+    "hot": true,
+    "order": 1,
+    "link": "buy-bigo-live.html"
+  },
   {
     "name": "魔物獵人：旅人 UID（港澳台服）",
     "image": "/images/mh-outlanders-hktw-uid.webp",
