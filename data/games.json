@@ -42,7 +42,7 @@
   {
     "name": "鳴潮",
     "image": "/images/wuthering-waves.webp",
-    "region": "twhkmo",
+    "region": "global",
     "hot": true,
     "order": 1,
     "link": "wuthering-waves-topup.html"
