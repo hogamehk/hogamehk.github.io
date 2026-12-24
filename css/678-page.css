@@ -410,11 +410,14 @@
 
 /* Show checkmark after selected item name */
 .spec-section .price-table .price-item-row.selected .price-item-name::after {
-    content: ' ✓' !important;
-    display: inline !important;
-    color: #22c55e;
-    font-size: 14px;
-    font-weight: 800;
+    content: "" !important;
+    display: inline-block !important;
+    width: 6px;
+    height: 11px;
+    margin-left: 6px;
+    border: solid #22c55e;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
     line-height: 1;
 }
 

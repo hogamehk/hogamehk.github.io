@@ -68,29 +68,30 @@
             .daily-special-title { font-size: 1.6rem; }
         }
     </style>
+    <link rel="stylesheet" href="css/ui-icons.css" />
 </head>
 <body>
     <div class="top-nav">
         <a href="https://www.uiduid.com" class="logo"><img src="images/logo.webp" alt="uiduid.com" style="height:32px;display:block;"></a>
-        <div class="menu-btn" onclick="toggleSidebar()">☰</div>
+        <div class="menu-btn" onclick="toggleSidebar()"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M4 7h16M4 12h16M4 17h16"/></svg></div>
         <div class="nav-actions"><a href="index.html" class="nav-btn">返回首頁</a></div>
     </div>
 
     <div class="sidebar" id="sidebar">
         <div class="nav-group">
             <div class="nav-group-title">商品分類</div>
-            <a href="game-card.html">🎮 遊戲點卡</a>
-            <a href="hot-topup.html">⚡ 遊戲儲值</a>
-            <a href="uid-topup.html">🆔 UID TOP UP</a>
-            <a href="daily-special.html" class="active">🔥 每日特價</a>
-            <a href="ai-membership.html">🧠 AI會員訂閱</a>
+            <a href="game-card.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="3" y="8" width="18" height="10" rx="3"/><path d="M8 13h4M10 11v4"/><circle cx="16" cy="12" r="0.8" fill="currentColor" stroke="none"/><circle cx="18" cy="14.5" r="0.8" fill="currentColor" stroke="none"/></svg> 遊戲點卡</a>
+            <a href="hot-topup.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M13 2L4 14h7l-1 8 10-14h-7l0-6z"/></svg> 遊戲儲值</a>
+            <a href="uid-topup.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="12" r="2"/><path d="M14 10h5M14 14h4"/></svg> UID TOP UP</a>
+            <a href="daily-special.html" class="active"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M12 3c2 3 1 5 1 5s3-1 4 2c1 3-1 8-5 9-4-1-6-5-5-9 1-3 3-4 3-4s-1-2 2-3z"/></svg> 每日特價</a>
+            <a href="ai-membership.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M9 4a3 3 0 0 0-3 3v1a3 3 0 0 0 0 6v1a3 3 0 0 0 3 3h1V4H9z"/><path d="M15 4a3 3 0 0 1 3 3v1a3 3 0 0 1 0 6v1a3 3 0 0 1-3 3h-1V4h1z"/></svg> AI會員訂閱</a>
         </div>
         <div class="nav-group">
             <div class="nav-group-title">政策條款</div>
-            <a href="payment.html">💳 支付方式</a>
-            <a href="terms.html">📜 使用條款</a>
-            <a href="sales-terms.html">🛒 銷售條款</a>
-            <a href="privacy.html">🔒 隱私政策</a>
+            <a href="payment.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg> 支付方式</a>
+            <a href="terms.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M7 4h10a2 2 0 0 1 2 2v13H8a3 3 0 0 1-3-3V6a2 2 0 0 1 2-2z"/><path d="M9 8h7M9 12h7M9 16h4"/></svg> 使用條款</a>
+            <a href="sales-terms.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2.2 11h10.6L21 7H7"/></svg> 銷售條款</a>
+            <a href="privacy.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 隱私政策</a>
         </div>
     </div>
 

@@ -292,15 +292,15 @@
       <div class="container">
         <div class="trust-strip">
           <div class="trust-item">
-            <div class="trust-icon">⚡</div>
+            <div class="trust-icon"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M13 2L4 14h7l-1 8 10-14h-7l0-6z"/></svg></div>
             <div><strong>秒充發貨</strong><span>付款後快速處理</span></div>
           </div>
           <div class="trust-item">
-            <div class="trust-icon">🔒</div>
+            <div class="trust-icon"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
             <div><strong>安全可靠</strong><span>加密結帳流程</span></div>
           </div>
           <div class="trust-item">
-            <div class="trust-icon">💬</div>
+            <div class="trust-icon"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-4 3v-3H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg></div>
             <div><strong>專人客服</strong><span>繁中支援協助</span></div>
           </div>
         </div>
@@ -375,7 +375,7 @@
   function renderProduct(id) {
     const p = getProduct(id);
     if (!p) {
-      return `<div class="container"><div class="empty-state"><div class="emoji">😕</div><h2>找不到商品</h2><a class="btn btn-accent" href="#/catalog">返回目錄</a></div></div>`;
+      return `<div class="container"><div class="empty-state"><div class="emoji"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><circle cx="12" cy="12" r="9"/><path d="M8 15c1.2-1.5 2.5-2 4-2s2.8.5 4 2"/><path d="M9 10h.01M15 10h.01"/></svg></div><h2>找不到商品</h2><a class="btn btn-accent" href="#/catalog">返回目錄</a></div></div>`;
     }
     const cat = getCategory(p.category);
     const defaultOpt = p.options[0];
@@ -483,7 +483,7 @@
         <div class="container">
           <div class="page-banner"><h1>購物車</h1></div>
           <div class="empty-state">
-            <div class="emoji">🛒</div>
+            <div class="emoji"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2.2 11h10.6L21 7H7"/></svg></div>
             <h2>購物車是空的</h2>
             <p>去挑幾件點卡或直充吧</p>
             <a class="btn btn-accent" href="#/catalog">開始購物</a>
@@ -607,7 +607,7 @@
                 <div><strong>信用卡</strong><span>Visa / Mastercard · 演示</span></div>
               </label>
             </div>
-            <div class="demo-note">⚠️ 此為演示結帳：按下「提交訂單」只會在本機產生訂單編號，不會向任何支付渠道扣款。</div>
+            <div class="demo-note"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg> 此為演示結帳：按下「提交訂單」只會在本機產生訂單編號，不會向任何支付渠道扣款。</div>
           </div>
 
           <aside class="order-side">
@@ -821,7 +821,7 @@
       return `
         <div class="container">
           <div class="empty-state" style="margin-top:2rem">
-            <div class="emoji">📦</div>
+            <div class="emoji"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M3 8l9-4 9 4-9 4-9-4z"/><path d="M3 8v8l9 4 9-4V8"/><path d="M12 12v8"/></svg></div>
             <h2>尚無訂單</h2>
             <a class="btn btn-accent" href="#/catalog">去逛逛</a>
           </div>
@@ -840,7 +840,7 @@
     return `
       <div class="container">
         <div class="confirm-card">
-          <div class="confirm-icon">✓</div>
+          <div class="confirm-icon"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M5 12l5 5 9-10"/></svg></div>
           <h1>訂單已建立</h1>
           <p>感謝你的購買（演示）。我們不會真正扣款或發貨。</p>
           <div class="order-id-box">

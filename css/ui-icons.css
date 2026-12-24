@@ -1,0 +1,57 @@
+/* Inline SVG icons used in place of emoji */
+.ui-icon {
+    width: 1em;
+    height: 1em;
+    display: inline-block;
+    vertical-align: -0.15em;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    pointer-events: none;
+}
+.ui-icon-filled {
+    fill: currentColor;
+    stroke: none;
+}
+.menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff8c00;
+}
+.menu-btn .ui-icon {
+    width: 22px;
+    height: 22px;
+}
+.search-icon .ui-icon {
+    width: 16px;
+    height: 16px;
+    display: block;
+}
+.sidebar a .ui-icon {
+    width: 16px;
+    height: 16px;
+    color: #ff8c00;
+}
+.advantage-icon .ui-icon,
+.service-icon .ui-icon,
+.trust-icon .ui-icon,
+.bn-icon .ui-icon,
+.confirm-icon .ui-icon,
+.checkmark .ui-icon {
+    width: 1em;
+    height: 1em;
+}
+.service-icon .ui-icon {
+    width: 36px;
+    height: 36px;
+    color: #ff8c00;
+}
+.advantage-icon .ui-icon {
+    width: 24px;
+    height: 24px;
+    color: #ff8c00;
+}
