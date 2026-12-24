@@ -6,8 +6,8 @@ window.XUEAIOK_DATA = {
     tagline: "乾淨好買的遊戲充值與點卡",
   },
   categories: [
-    { id: "giftcard", name: "點卡禮品", icon: "🎁" },
-    { id: "mobile", name: "手遊直充", icon: "📱" },
+    { id: "giftcard", name: "點卡禮品", icon: '<svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="4" y="11" width="16" height="9" rx="1"/><path d="M4 11h16V8H4v3zM12 8v12M12 8c0-2-1.5-4-3.5-4S6 6 8 8h4zm0 0c0-2 1.5-4 3.5-4S18 6 16 8h-4z"/></svg>' },
+    { id: "mobile", name: "手遊直充", icon: '<svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>' },
   ],
   products: [
     {

@@ -44,6 +44,14 @@ body {
     font-size: 18px;
     cursor: pointer;
     width: 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff8c00;
+}
+.menu-btn .ui-icon {
+    width: 22px;
+    height: 22px;
 }
 .search-box {
     flex: 1;
@@ -75,6 +83,13 @@ body {
     transform: translateY(-50%);
     font-size: 14px;
     color: #ff8c00;
+    display: inline-flex;
+    align-items: center;
+}
+.search-icon .ui-icon {
+    width: 16px;
+    height: 16px;
+    display: block;
 }
 .nav-actions {
     display: flex;
@@ -174,11 +189,25 @@ body {
     transition: all 0.2s ease;
     gap: 12px;
 }
-.sidebar a i {
+.sidebar a i,
+.sidebar a .ui-icon {
     font-size: 16px;
     width: 20px;
     text-align: center;
     color: #ff8c00;
+}
+.ui-icon {
+    width: 1em;
+    height: 1em;
+    display: inline-block;
+    vertical-align: -0.15em;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    pointer-events: none;
 }
 .sidebar a:hover,
 .sidebar a.active {
@@ -187,7 +216,7 @@ body {
     color: #fff;
 }
 
-/* 輪播圖 —— 修復重點區域 */
+/* 輪播圖：寬度由 JS 依實際張數設定，支援 2 或 3 張 */
 .carousel {
     position: relative;
     width: 100%;
@@ -202,20 +231,19 @@ body {
 }
 .carousel-inner {
     display: flex;
-    width: 300%;
+    width: 100%;
     height: 100%;
     transition: transform 0.5s ease-in-out;
 }
 .carousel-item {
-    /* 每個項目佔 carousel-inner 的 1/3，等於顯示區寬度 */
-    flex: 0 0 33.3333%;
-    width: 33.3333%;
+    flex: 0 0 100%;
+    width: 100%;
     height: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
     background: transparent;
-    overflow: hidden; /* 👈 關鍵修復 */
+    overflow: hidden;
 }
 .carousel-item img {
     width: 100%;
@@ -233,14 +261,28 @@ body {
     gap: 8px;
 }
 .carousel-indicator {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+}
+.carousel-indicator::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
     width: 10px;
     height: 10px;
+    margin: -5px 0 0 -5px;
     border-radius: 50%;
     background: #555;
-    cursor: pointer;
     transition: background 0.3s;
 }
-.carousel-indicator.active {
+.carousel-indicator.active::after {
     background: #ff8c00;
 }
 
@@ -276,6 +318,10 @@ body {
     font-size: 36px;
     color: #ff8c00;
     margin-bottom: 15px;
+}
+.service-icon .ui-icon {
+    width: 36px;
+    height: 36px;
 }
 .service-title {
     font-size: 18px;
@@ -430,6 +476,10 @@ body {
     font-size: 24px;
     color: #ff8c00;
     margin-bottom: 10px;
+}
+.advantage-icon .ui-icon {
+    width: 24px;
+    height: 24px;
 }
 .advantage-title {
     font-size: 16px;

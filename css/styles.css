@@ -110,6 +110,10 @@ body::before {
     font-size: 18px;
     cursor: pointer;
     width: 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff8c00;
 }
 .nav-actions {
     display: flex;
@@ -318,14 +322,15 @@ body::before {
     background: rgba(255, 140, 0, 0.15);
 }
 .price-item-row.selected::before {
-    content: "✓";
+    content: "";
     position: absolute;
-    left: 12px;
+    left: 14px;
     top: 50%;
-    transform: translateY(-50%);
-    color: #4caf50;
-    font-weight: bold;
-    font-size: 16px;
+    width: 6px;
+    height: 11px;
+    border: solid #4caf50;
+    border-width: 0 2px 2px 0;
+    transform: translateY(-60%) rotate(45deg);
 }
 .price-item-row:hover {
     border-color: #ff8c00;

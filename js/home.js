@@ -9,7 +9,7 @@ async function initHomepage() {
     ]);
 
     if (!cardsRes.ok || !gamesRes.ok || !carouselRes.ok) {
-      console.warn('⚠️ 某些 JSON 檔案載入失敗，但繼續執行');
+      console.warn('某些 JSON 檔案載入失敗，但繼續執行');
     }
 
     // 解析 JSON，若失敗則設為空陣列（避免整個崩潰）
@@ -24,7 +24,7 @@ async function initHomepage() {
     setupSearch(allSearchItems);
     renderCarousel(carouselItems);
   } catch (error) {
-    console.error('❌ 首頁初始化發生錯誤:', error);
+    console.error('首頁初始化發生錯誤:', error);
   }
 }
 
@@ -75,50 +75,85 @@ function setupSearch(items) {
   });
 }
 
-// ========== 輪播圖 ==========
+// ========== 輪播圖（支援 2 或 3 張，亦可顯示其他張數） ==========
 function renderCarousel(images) {
   const inner = document.getElementById('carouselInner');
   const indicators = document.getElementById('carouselIndicators');
   if (!inner || !indicators) return;
 
-  // 按 order 排序（若無 order 則按原始順序）
-  images.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+  const slides = (Array.isArray(images) ? images : [])
+    .filter(img => img && img.imageUrl)
+    .sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
 
-  inner.innerHTML = images.map((img, i) =>
+  if (slides.length === 0) {
+    inner.innerHTML = '';
+    indicators.innerHTML = '';
+    return;
+  }
+
+  inner.innerHTML = slides.map((img, i) =>
     `<div class="carousel-item${i === 0 ? ' active' : ''}">
-      <img src="${img.imageUrl}" alt="${img.alt || ''}" loading="lazy"
-           onerror="this.src='images/placeholder-banner.jpg';">
+      <img src="${img.imageUrl}" alt="${img.alt || ''}" loading="${i === 0 ? 'eager' : 'lazy'}">
     </div>`
   ).join('');
 
-  indicators.innerHTML = images.map((_, i) =>
-    `<div class="carousel-indicator${i === 0 ? ' active' : ''}"></div>`
-  ).join();
+  indicators.innerHTML = slides.map((_, i) =>
+    `<button type="button" class="carousel-indicator${i === 0 ? ' active' : ''}" aria-label="第 ${i + 1} 張輪播圖"></button>`
+  ).join('');
 
-  // 自動輪播邏輯
-  let currentIndex = 0;
   const items = inner.querySelectorAll('.carousel-item');
   const dots = indicators.querySelectorAll('.carousel-indicator');
+  const totalSlides = items.length;
+
+  inner.style.width = (totalSlides * 100) + '%';
+  items.forEach(item => {
+    const basis = (100 / totalSlides) + '%';
+    item.style.flex = '0 0 ' + basis;
+    item.style.width = basis;
+  });
+
+  items.forEach(item => {
+    const image = item.querySelector('img');
+    if (!image) return;
+    image.addEventListener('error', () => {
+      item.hidden = true;
+    });
+  });
+
+  let currentIndex = 0;
+  let slideTimer = null;
 
   function showSlide(index) {
-    items.forEach(item => item.classList.remove('active'));
-    dots.forEach(dot => dot.classList.remove('active'));
-    items[index].classList.add('active');
-    dots[index].classList.add('active');
-    currentIndex = index;
+    currentIndex = (index + totalSlides) % totalSlides;
+    inner.style.transform = `translateX(-${(currentIndex * 100) / totalSlides}%)`;
+    items.forEach((item, i) => item.classList.toggle('active', i === currentIndex));
+    dots.forEach((dot, i) => dot.classList.toggle('active', i === currentIndex));
+  }
+
+  function startAutoPlay() {
+    stopAutoPlay();
+    if (totalSlides < 2) return;
+    slideTimer = setInterval(() => {
+      showSlide(currentIndex + 1);
+    }, 5000);
+  }
+
+  function stopAutoPlay() {
+    if (slideTimer) {
+      clearInterval(slideTimer);
+      slideTimer = null;
+    }
   }
 
   dots.forEach((dot, i) => {
-    dot.addEventListener('click', () => showSlide(i));
+    dot.addEventListener('click', () => {
+      showSlide(i);
+      startAutoPlay();
+    });
   });
 
-  // 每 5 秒自動切換
-  if (items.length > 1) {
-    setInterval(() => {
-      const next = (currentIndex + 1) % items.length;
-      showSlide(next);
-    }, 5000);
-  }
+  showSlide(0);
+  startAutoPlay();
 }
 
 // ========== 啟動 ==========

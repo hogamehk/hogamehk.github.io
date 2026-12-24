@@ -234,6 +234,7 @@
       margin-left: 10px;
     }
   </style>
+    <link rel="stylesheet" href="css/ui-icons.css" />
 </head>
 <body>
 
@@ -373,7 +374,7 @@
       document.getElementById('itemsList').textContent = '尚未新增任何商品';
     } catch (err) {
       console.error('載入失敗:', err);
-      alert('⚠️ 無法載入商品清單');
+      alert('<svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg> 無法載入商品清單');
     }
   }
 
@@ -391,7 +392,7 @@
     list.forEach(item => {
       const opt = document.createElement('option');
       opt.value = item.name;
-      opt.textContent = (isHot(item) ? '★ ' : '') + item.name;
+      opt.textContent = (isHot(item) ? 'HOT ' : '') + item.name;
       sel.appendChild(opt);
     });
   }
@@ -586,7 +587,7 @@
 
       <div class="footer">HOGAME ONLINE ENTERTAINMENT LIMITED</div>
       <div class="success-badge">
-        <span class="checkmark">✓</span> 付款已完成，謝謝惠顧
+        <span class="checkmark"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M5 12l5 5 9-10"/></svg></span> 付款已完成，謝謝惠顧
       </div>
     `;
 

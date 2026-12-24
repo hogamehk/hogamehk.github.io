@@ -1,3 +1,4 @@
+(function () {
 // ========== 首頁熱賣區鏈接 ==========
 const productRoutes = {
     'mycard': 'mycard.html',
@@ -49,74 +50,57 @@ overlay.style.cssText = `
 `;
 document.body.appendChild(overlay);
 
-menuBtn.addEventListener('click', () => {
-    sidebar.classList.add('active');
-    overlay.style.display = 'block';
-});
+if (menuBtn && sidebar) {
+    menuBtn.addEventListener('click', () => {
+        const open = !sidebar.classList.contains('active');
+        sidebar.classList.toggle('active', open);
+        overlay.style.display = open ? 'block' : 'none';
+    });
 
-overlay.addEventListener('click', () => {
-    sidebar.classList.remove('active');
-    overlay.style.display = 'none';
-});
-
-// 輪播圖邏輯（支援 3 張圖）
-let currentSlide = 0;
-const carouselInner = document.querySelector('.carousel-inner');
-const indicators = document.querySelectorAll('.carousel-indicator');
-const totalSlides = 3;
-
-function updateCarousel() {
-    const percent = (currentSlide * 100) / totalSlides; 
-    carouselInner.style.transform = `translateX(-${percent}%)`;
-    indicators.forEach((ind, i) => {
-        ind.classList.toggle('active', i === currentSlide);
+    overlay.addEventListener('click', () => {
+        sidebar.classList.remove('active');
+        overlay.style.display = 'none';
     });
 }
 
-function nextSlide() {
-    currentSlide = (currentSlide + 1) % totalSlides;
-    updateCarousel();
-}
-
-let slideInterval = setInterval(nextSlide, 4000);
-
-indicators.forEach((ind, i) => {
-    ind.addEventListener('click', () => {
-        clearInterval(slideInterval);
-        currentSlide = i;
-        updateCarousel();
-        slideInterval = setInterval(nextSlide, 4000);
-    });
-});
+// 首頁輪播由 js/home.js 依實際張數控制，避免與舊的固定 3 張邏輯互相覆蓋。
 
 // 回到頂部
 const backToTop = document.querySelector('.back-to-top');
-window.addEventListener('scroll', () => {
-    backToTop.classList.toggle('show', window.scrollY > 300);
-});
-backToTop.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-});
+if (backToTop) {
+    window.addEventListener('scroll', () => {
+        backToTop.classList.toggle('show', window.scrollY > 300);
+    });
+    backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+}
 
 // 支付彈窗觸發（攔截 payment.html）
 const paymentLink = document.getElementById('payment-link');
 const modalOverlay = document.querySelector('.modal-overlay');
 const closeModal = document.querySelector('.close-modal');
 
-paymentLink.addEventListener('click', (e) => {
-    e.preventDefault();
-    modalOverlay.classList.add('show');
-});
+if (paymentLink && modalOverlay) {
+    paymentLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        modalOverlay.classList.add('show');
+    });
+}
 
-closeModal.addEventListener('click', () => {
-    modalOverlay.classList.remove('show');
-});
-
-modalOverlay.addEventListener('click', (e) => {
-    if (e.target === modalOverlay) {
+if (closeModal && modalOverlay) {
+    closeModal.addEventListener('click', () => {
         modalOverlay.classList.remove('show');
-    }
-});
+    });
+}
+
+if (modalOverlay) {
+    modalOverlay.addEventListener('click', (e) => {
+        if (e.target === modalOverlay) {
+            modalOverlay.classList.remove('show');
+        }
+    });
+}
 
 // ========== 商品資料庫 ==========
 const allProducts = [
@@ -148,12 +132,14 @@ const searchDropdown = document.getElementById('searchDropdown');
 
 // 點擊其他地方關閉下拉
 document.addEventListener('click', (e) => {
+    if (!searchInput || !searchDropdown) return;
     if (!searchInput.contains(e.target) && !searchDropdown.contains(e.target)) {
         searchDropdown.classList.remove('show');
     }
 });
 
 // 搜尋邏輯
+if (searchInput && searchDropdown) {
 searchInput.addEventListener('input', function () {
     const keyword = this.value.trim().toLowerCase();
     
@@ -189,6 +175,7 @@ searchInput.addEventListener('keypress', function (e) {
         }
     }
 });
+}
 
 // ========== 登入/註冊功能 ==========
 const loginBtn = document.getElementById('loginBtn');
@@ -203,10 +190,13 @@ const loginForm = document.getElementById('loginForm');
 const registerForm = document.getElementById('registerForm');
 
 // 打開登入彈窗
+if (loginBtn && loginModal) {
 loginBtn.addEventListener('click', () => {
     loginModal.classList.add('show');
 });
+}
 
+if (registerBtn && registerModal && loginClose && registerClose && switchToRegister && switchToLogin && loginModal && loginForm && registerForm) {
 // 打開註冊彈窗
 registerBtn.addEventListener('click', () => {
     registerModal.classList.add('show');
@@ -286,3 +276,5 @@ registerForm.addEventListener('submit', (e) => {
     registerModal.classList.remove('show');
     registerForm.reset();
 });
+}
+})();

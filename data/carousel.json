@@ -1,5 +1,4 @@
 [
-  { "imageUrl": "/images/arknights-endfield.webp", "alt": "ro", "order": 2 },
-  { "imageUrl": "/images/1.webp", "alt": "pubg", "order": 3 },
-  { "imageUrl": "/images/3.webp", "alt": "mycard", "order": 4 }
+  { "imageUrl": "/images/arknights-endfield.webp", "alt": "明日方舟：終末地", "order": 1 },
+  { "imageUrl": "/images/3.webp", "alt": "MyCard", "order": 2 }
 ]
