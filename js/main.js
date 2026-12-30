@@ -141,7 +141,7 @@ document.addEventListener('click', (e) => {
 // 搜尋邏輯
 if (searchInput && searchDropdown) {
 searchInput.addEventListener('input', function () {
-    const keyword = this.value.trim().toLowerCase();
+    const keyword = this.value.trim().toLowerCase().replace(/\s+/g, '');
     
     if (keyword === '') {
         searchDropdown.classList.remove('show');
@@ -149,8 +149,8 @@ searchInput.addEventListener('input', function () {
     }
 
     const filtered = allProducts.filter(p =>
-        p.name.toLowerCase().includes(keyword) ||
-        p.desc.toLowerCase().includes(keyword)
+        p.name.toLowerCase().replace(/\s+/g, '').includes(keyword) ||
+        p.desc.toLowerCase().replace(/\s+/g, '').includes(keyword)
     );
 
     if (filtered.length > 0) {
