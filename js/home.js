@@ -29,6 +29,10 @@ async function initHomepage() {
 }
 
 // ========== 搜尋功能 ==========
+function normalizeSearchText(value) {
+  return String(value || '').toLowerCase().replace(/\s+/g, '');
+}
+
 function setupSearch(items) {
   const searchInput = document.querySelector('.search-input');
   const searchDropdown = document.getElementById('searchDropdown');
@@ -43,15 +47,15 @@ function setupSearch(items) {
 
   // 輸入搜尋
   searchInput.addEventListener('input', () => {
-    const keyword = searchInput.value.trim().toLowerCase();
+    const keyword = normalizeSearchText(searchInput.value);
     if (keyword === '') {
       searchDropdown.classList.remove('show');
       return;
     }
 
     const filtered = items.filter(item =>
-      (typeof item.name === 'string' && item.name.toLowerCase().includes(keyword)) ||
-      (typeof item.desc === 'string' && item.desc.toLowerCase().includes(keyword))
+      (typeof item.name === 'string' && normalizeSearchText(item.name).includes(keyword)) ||
+      (typeof item.desc === 'string' && normalizeSearchText(item.desc).includes(keyword))
     );
 
     if (filtered.length > 0) {

@@ -269,13 +269,13 @@ const searchInput = document.querySelector('.search-input');
 const searchDropdown = document.getElementById('searchDropdown');
 
 searchInput.addEventListener('input', function() {
-    const val = this.value.trim().toLowerCase();
+    const val = this.value.trim().toLowerCase().replace(/\s+/g, '');
     if (!val) {
         searchDropdown.innerHTML = '';
         searchDropdown.classList.remove('show');
         return;
     }
-    const results = searchData.filter(item => item.name.toLowerCase().includes(val));
+    const results = searchData.filter(item => item.name.toLowerCase().replace(/\s+/g, '').includes(val));
     if (results.length === 0) {
         searchDropdown.innerHTML = '<div class="search-result-item">無匹配商品</div>';
         searchDropdown.classList.add('show');

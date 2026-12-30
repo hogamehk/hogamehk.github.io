@@ -50,10 +50,10 @@ async function loadProducts() {
 }
 
 function filterCards() {
-  const keyword = document.getElementById('searchInput')?.value.toLowerCase() || '';
+  const keyword = (document.getElementById('searchInput')?.value || '').toLowerCase().replace(/\s+/g, '');
   const region = document.getElementById('regionFilter')?.value || '';
   const filtered = allProducts.filter(c =>
-    (c.name?.toLowerCase().includes(keyword)) && (!region || c.region === region)
+    ((c.name || '').toLowerCase().replace(/\s+/g, '').includes(keyword)) && (!region || c.region === region)
   );
   renderCards(filtered);
 }
