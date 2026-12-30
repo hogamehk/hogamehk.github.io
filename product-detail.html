@@ -1,1737 +1,871 @@
 <!DOCTYPE html>
 <html lang="zh-HK">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="index, follow">
-    <meta name="last-modified" content="2026-01-20">
-    <link rel="canonical" href="https://uiduid.com/mycard.html">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="index, follow" name="robots"/>
+<title>MyCard 儲值 - HK MyCard 10000點 至 TW MyCard 30點｜轉數快/FPS/AlipayHK/WeChat Pay | uiduid.com</title>
+<meta content="MyCard 點數卡 HK 版與 TW 版適用台灣多平台遊戲充值、會員扣點、線上消費，uiduid.com 提供安全購買，HK$7起（HK MyCard 30點），付款後1–15分鐘收到卡密。支援支付方式：轉數快、FPS、信用卡、WeChat Pay、PayMe、Crypto、Touch n Go、GRABPAY、FPX、LINE Pay、MyCard會員扣點、JKOPAY 等。" name="description"/>
+<meta content="MyCard, MyCard, uiduid.com, 轉數快, FPS" name="keywords"/>
+<meta content="uiduid.com" name="author"/>
+<meta content="zh-HK" name="language"/>
+<link href="https://uiduid.com/product-detail.html" rel="canonical"/>
+<meta content="MyCard 儲值 - HK MyCard 10000點 至 TW MyCard 30點｜轉數快/FPS/AlipayHK/WeChat Pay | uiduid.com" property="og:title"/>
+<meta content="MyCard 點數卡 HK 版與 TW 版適用台灣多平台遊戲充值、會員扣點、線上消費，uiduid.com 提供安全購買，HK$7起（HK MyCard 30點），付款後1–15分鐘收到卡密。支援支付方式：轉數快、FPS、信用卡、WeChat Pay、PayMe、Crypto、Touch n Go、GRABPAY、FPX、LINE Pay、MyCard會員扣點、JKOPAY 等。" property="og:description"/>
+<meta content="https://uiduid.com/images/mycard.webp" property="og:image"/>
+<meta content="https://uiduid.com/product-detail.html" property="og:url"/>
+<meta content="product" property="og:type"/>
+<meta content="uiduid.com" property="og:site_name"/>
+<meta content="zh_HK" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="MyCard 儲值 - HK MyCard 10000點 至 TW MyCard 30點｜轉數快/FPS/AlipayHK/WeChat Pay | uiduid.com" name="twitter:title"/>
+<meta content="MyCard 點數卡 HK 版與 TW 版適用台灣多平台遊戲充值、會員扣點、線上消費，uiduid.com 提供安全購買，HK$7起（HK MyCard 30點），付款後1–15分鐘收到卡密。支援支付方式：轉數快、FPS、信用卡、WeChat Pay、PayMe、Crypto、Touch n Go、GRABPAY、FPX、LINE Pay、MyCard會員扣點、JKOPAY 等。" name="twitter:description"/>
+<meta content="https://uiduid.com/images/mycard.webp" name="twitter:image"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+<link href="/css/styles.css" rel="stylesheet"/>
+<link href="/css/sp.css" rel="stylesheet"/>
+<style>
 
-    <title>MyCard 點數卡 HK & TW 版 – uiduid.com 安全即時發碼 HK$7起</title>
-    <meta name="description" content="MyCard 點數卡 HK 版與 TW 版適用台灣多平台遊戲充值、會員扣點、線上消費，uiduid.com 提供安全購買，HK$7起（HK MyCard 30點），付款後1–15分鐘收到卡密。支援支付方式：轉數快、FPS、信用卡、WeChat Pay、PayMe、Crypto、Touch n Go、GRABPAY、FPX、LINE Pay、MyCard會員扣點、JKOPAY 等，多年零負評。">
+    .trust-block { margin:22px 0 8px; padding:18px 16px; border-radius:16px; border:1px solid rgba(94,234,212,.35); background:linear-gradient(135deg,rgba(15,118,110,.28),rgba(15,23,42,.62)); box-shadow:0 12px 28px rgba(0,0,0,.22); }
+    .trust-block h2 { margin:0 0 12px; color:#ecfeff; font-size:1.2rem; display:flex; align-items:center; gap:10px; }
+    .trust-block h2 i { color:#5eead4; }
+    .trust-badges { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
+    .trust-badge { display:inline-flex; align-items:center; gap:6px; padding:7px 12px; border-radius:999px; border:1px solid rgba(255,255,255,.18); background:rgba(6,10,20,.42); color:#e7fff9; font-size:.92rem; font-weight:700; }
+    .trust-badge i { color:#99f6e4; }
+    .trust-block p { margin:0; color:#dbeafe; line-height:1.7; font-size:.98rem; }
 
-    <!-- Open Graph & Twitter Card -->
-    <meta property="og:title" content="MyCard 點數卡 HK & TW 版 – uiduid.com 遊戲點卡商城">
-    <meta property="og:description" content="MyCard 點數卡安全購買，即時發碼，HK$7起（30點），支援 HK 與 TW 版本，支付方式超多。">
-    <meta property="og:type" content="product">
-    <meta property="og:url" content="https://uiduid.com/mycard.html">
-    <meta property="og:image" content="https://uiduid.com/images/mycard.webp">
-    <meta property="og:site_name" content="uiduid.com 遊戲點卡商城">
-    <meta name="twitter:card" content="summary_large_image">
+.top-nav{display:flex;align-items:center;gap:12px}.top-nav .search-box{position:relative;flex:1;min-width:0;max-width:520px}.top-nav .search-input{width:100%;height:36px;font-size:16px;border:1px solid rgba(255,255,255,.22);border-radius:20px;background:rgba(6,10,20,.55);color:#fff;padding:0 14px 0 36px;outline:none}.top-nav .search-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:14px;pointer-events:none}.top-nav .search-dropdown{display:none;position:absolute;left:0;right:0;top:calc(100% + 6px);max-height:280px;overflow:auto;background:rgba(10,16,28,.96);border:1px solid rgba(255,255,255,.16);border-radius:12px;z-index:1000}.top-nav .search-dropdown.show{display:block}.top-nav .search-result-item{display:block;padding:10px 14px;color:#eaf1ff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.08)}.top-nav .search-result-item:hover{background:rgba(255,255,255,.08)}
+.product-usage-notice{margin:20px 0 24px;padding:18px 20px;border:1px solid rgba(255,179,71,.72);border-left:5px solid #ffb347;border-radius:14px;background:linear-gradient(135deg,rgba(120,72,12,.42),rgba(15,23,42,.72));color:#fff3df;box-shadow:0 12px 28px rgba(0,0,0,.22)}.product-usage-notice h2{margin:0 0 10px;color:#ffd28a;font-size:1.15rem}.product-usage-notice p{margin:7px 0;line-height:1.7}.product-usage-notice strong{color:#ffe0a8}
+.official-site-link{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 22px;border:1px solid rgba(255,193,7,.65);border-radius:999px;background:linear-gradient(135deg,rgba(255,152,0,.22),rgba(255,193,7,.08));color:#ffe0a8!important;text-decoration:none;font-size:16px;font-weight:800;box-shadow:0 8px 20px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.16);transition:transform .2s ease,background .2s ease,box-shadow .2s ease}.official-site-link:hover,.official-site-link:focus-visible{background:linear-gradient(135deg,rgba(255,152,0,.42),rgba(255,193,7,.16));box-shadow:0 10px 24px rgba(255,152,0,.22),inset 0 1px 0 rgba(255,255,255,.2);transform:translateY(-2px);outline:none}.official-site-link i:first-child{color:#ffb300;font-size:1.2em}.official-site-link .external-icon{font-size:.78em;color:#fff0c2}
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:24px 0 30px}.feature-card,.notice-section,.info-section{background:rgba(15,23,42,.58);border:1px solid rgba(255,255,255,.16);box-shadow:0 14px 34px rgba(0,0,0,.24);backdrop-filter:blur(10px)}.feature-card{border-radius:16px;padding:20px 18px}.feature-card i{color:#ff9800;font-size:2.4rem;margin-bottom:12px;display:block}.feature-card h3{margin:0 0 8px;color:#fff;font-size:1.15em}.feature-card p{margin:0;color:#e0e0e0;line-height:1.55}.notice-section,.info-section{margin-top:28px;padding:22px 20px;border-radius:20px}.notice-title,.info-title{margin:0 0 14px;display:flex;align-items:center;gap:10px;color:#f9fbff;font-size:1.28rem}.notice-title i{color:#ffb347}.info-title i{color:#5eead4}.notice-list,.info-list,.guide-steps,.faq-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}.notice-list>li,.info-list li,.guide-steps li,.faq-item{border:1px solid rgba(255,255,255,.1);border-radius:12px;background:rgba(6,10,20,.34);padding:11px 13px;color:#eaf1ff;line-height:1.7}.notice-list>li{border-left:4px solid rgba(255,179,71,.85)}.notice-list strong{color:#ffe2ae}.info-list strong,.faq-a strong{color:#8be9d4}.guide-steps{counter-reset:mycardGuide}.guide-steps li{counter-increment:mycardGuide;position:relative;padding-left:52px;background:linear-gradient(120deg,rgba(37,99,235,.14),rgba(20,184,166,.08))}.guide-steps li:before{content:counter(mycardGuide);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#38bdf8,#14b8a6);color:#03232a;font-weight:800}.faq-q{margin:0;color:#fef3c7;font-weight:700;line-height:1.55}.faq-a{margin:8px 0 0;color:#e6f0ff;line-height:1.7}.product-attr{margin:24px 0}.meihua-attr{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.meihua-attr-item{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(15,23,42,.58);color:#fff}.meihua-attr-item i{color:#ffb347;font-size:1.4rem}.meihua-attr-label{font-weight:700}.contact-section{margin-top:28px}.contact-section-beauty{padding:22px;border-radius:20px;background:rgba(15,23,42,.58);border:1px solid rgba(255,255,255,.16);box-shadow:0 14px 34px rgba(0,0,0,.24);backdrop-filter:blur(10px)}.contact-list-ys{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.contact-main-item{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;color:#fff}.contact-main-item i{font-size:1.5rem;color:#8be9d4}.contact-main-value{color:#fff;text-decoration:none}.contact-desc{color:#fff}.contact-desc ul{margin:0 0 20px;padding-left:20px;line-height:1.8}.contact-desc p{line-height:1.7}
+.price-list-container{display:grid;gap:10px}.price-item-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 16px;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(15,23,42,.62);cursor:pointer}.price-item-row.selected{border-color:#ff9800;background:rgba(255,152,0,.16)}.price-item-name{flex:1;color:#fff;font-weight:700}.price-item-prices{display:flex;align-items:center;gap:12px}.price-item-discount{color:#ffb347;font-weight:800;white-space:nowrap}.price-item-discount-tag,.price-item-stock{color:#bdeee3;font-size:.85em}.price-item-actions,.price-item-qty{display:flex;align-items:center;gap:5px}.price-item-qty{padding:2px;border:1px solid rgba(255,255,255,.2);border-radius:6px}.price-item-qty-btn{width:26px;height:26px;border:0;background:transparent;color:#fff;cursor:pointer;font-weight:700}.price-item-qty-input{width:30px;border:0;background:transparent;color:#fff;text-align:center}.content-section{margin-top:28px;padding:22px 20px;border:1px solid rgba(255,255,255,.14);border-radius:16px;background:rgba(15,23,42,.62);color:#eaf1ff;line-height:1.7}.content-section h2{color:#fff;margin-top:0}.content-section li{margin:8px 0}@media(max-width:600px){.price-item-row{align-items:flex-start;flex-direction:column;gap:8px}.price-item-prices{width:100%;justify-content:space-between}}
+.smart-customer-service{position:fixed;bottom:24px;left:24px;z-index:99999;display:flex;flex-direction:column;align-items:flex-start}.service-menu{display:flex;flex-direction:column;gap:10px;margin-bottom:14px;opacity:0;transform:translateY(16px) scale(.96);pointer-events:none;transition:opacity .32s ease,transform .32s ease;transform-origin:bottom left}.smart-customer-service.active .service-menu{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}.service-item{display:flex;align-items:center;gap:12px;padding:12px 20px;border:1px solid rgba(255,255,255,.34);border-radius:30px;color:#fff;text-decoration:none;font-weight:600;font-size:14px;cursor:pointer;white-space:nowrap;box-shadow:0 10px 28px rgba(0,0,0,.26)}.service-item.whatsapp{background:linear-gradient(135deg,rgba(37,211,102,.88),rgba(22,163,74,.84))}.service-item.wechat{background:linear-gradient(135deg,rgba(7,193,96,.88),rgba(5,150,105,.84))}.service-item.line{background:linear-gradient(135deg,rgba(6,199,85,.9),rgba(5,150,70,.86))}.service-item.discord{background:linear-gradient(135deg,rgba(88,101,242,.9),rgba(59,130,246,.85))}.service-main-btn{width:60px;height:60px;border:1px solid rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f97316,#ec4899 52%,#6366f1);color:#fff;font-size:24px;cursor:pointer;box-shadow:0 12px 26px rgba(17,24,39,.42)}.floating-control-hidden{opacity:0;visibility:hidden;pointer-events:none}.back-home-wrap{position:fixed;right:24px;bottom:100px;z-index:1000}.back-home-btn{display:inline-flex;gap:8px;align-items:center}
+@media(max-width:768px){.smart-customer-service{bottom:110px;left:16px}.service-main-btn{width:52px;height:52px;font-size:21px}.service-item{padding:11px 16px;font-size:13px}.back-home-wrap{right:16px;bottom:100px}}
+@media(max-width:600px){.contact-list-ys{grid-template-columns:repeat(2,1fr);gap:8px}.contact-section-beauty{padding:16px 12px}.contact-main-item{font-size:13px;flex-direction:column;gap:4px}.meihua-attr{gap:8px}.meihua-attr-item{padding:12px 8px;font-size:13px}}
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Schema 強化版 -->
-    <script type="application/ld+json">
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "OnlineStore",
+  "@id": "https://uiduid.com/#organization",
+  "name": "UIDUID.COM",
+  "url": "https://uiduid.com",
+  "image": "https://uiduid.com/images/logo.webp",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "HK",
+    "addressRegion": "Hong Kong",
+    "addressLocality": "Hong Kong"
+  },
+  "areaServed": [
     {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "MyCard 點數卡 (HK & TW 版)",
-      "image": "https://uiduid.com/images/mycard.webp",
-      "description": "MyCard 點數卡 HK 版與 TW 版適用台灣多平台遊戲充值、會員扣點、線上消費等。uiduid.com 提供安全購買，HK$7起（HK MyCard 30點），付款後1–15分鐘發送卡密。支援支付方式：轉數快、FPS、信用卡、WeChat Pay、PayMe、Crypto、Touch n Go、GRABPAY、FPX、LINE Pay、MyCard會員扣點、JKOPAY 等，支援全球用戶，多年零負評。",
-      "sku": "MYCARD-HK-TW",
-      "brand": { "@type": "Brand", "name": "MyCard" },
-      "offers": {
-        "@type": "AggregateOffer",
-        "lowPrice": "7",
-        "highPrice": "2235",
-        "offerCount": "42",
-        "priceCurrency": "HKD",
-        "availability": "https://schema.org/InStock",
-        "seller": {
-          "@type": "Organization",
-          "name": "uiduid.com 遊戲點卡商城",
-          "url": "https://uiduid.com"
-        },
-        "offers": [
-          {"@type": "Offer", "name": "HK MyCard 30點", "price": "7"},
-          {"@type": "Offer", "name": "TW MyCard 30點", "price": "8"},
-          {"@type": "Offer", "name": "HK MyCard 50點", "price": "12"},
-          {"@type": "Offer", "name": "TW MyCard 50點", "price": "13"},
-          {"@type": "Offer", "name": "HK MyCard 90點", "price": "21"},
-          {"@type": "Offer", "name": "TW MyCard 90點", "price": "23"},
-          {"@type": "Offer", "name": "HK MyCard 150點", "price": "34"},
-          {"@type": "Offer", "name": "TW MyCard 150點", "price": "36"},
-          {"@type": "Offer", "name": "HK MyCard 170點", "price": "38"},
-          {"@type": "Offer", "name": "TW MyCard 170點", "price": "41"},
-          {"@type": "Offer", "name": "HK MyCard 300點", "price": "68"},
-          {"@type": "Offer", "name": "TW MyCard 300點", "price": "70"},
-          {"@type": "Offer", "name": "HK MyCard 350點", "price": "79"},
-          {"@type": "Offer", "name": "TW MyCard 350點", "price": "82"},
-          {"@type": "Offer", "name": "HK MyCard 400點", "price": "90"},
-          {"@type": "Offer", "name": "TW MyCard 400點", "price": "93"},
-          {"@type": "Offer", "name": "HK MyCard 450點", "price": "101"},
-          {"@type": "Offer", "name": "TW MyCard 450點", "price": "105"},
-          {"@type": "Offer", "name": "HK MyCard 500點", "price": "111"},
-          {"@type": "Offer", "name": "TW MyCard 500點", "price": "116"},
-          {"@type": "Offer", "name": "HK MyCard 750點", "price": "167"},
-          {"@type": "Offer", "name": "TW MyCard 750點", "price": "175"},
-          {"@type": "Offer", "name": "HK MyCard 1000點", "price": "221"},
-          {"@type": "Offer", "name": "TW MyCard 1000點", "price": "225"},
-          {"@type": "Offer", "name": "HK MyCard 1150點", "price": "256"},
-          {"@type": "Offer", "name": "TW MyCard 1150點", "price": "259"},
-          {"@type": "Offer", "name": "HK MyCard 1490點", "price": "331"},
-          {"@type": "Offer", "name": "TW MyCard 1490點", "price": "336"},
-          {"@type": "Offer", "name": "HK MyCard 1690點", "price": "376"},
-          {"@type": "Offer", "name": "TW MyCard 1690點", "price": "381"},
-          {"@type": "Offer", "name": "HK MyCard 2000點", "price": "440"},
-          {"@type": "Offer", "name": "TW MyCard 2000點", "price": "450"},
-          {"@type": "Offer", "name": "HK MyCard 2500點", "price": "552"},
-          {"@type": "Offer", "name": "TW MyCard 2500點", "price": "563"},
-          {"@type": "Offer", "name": "HK MyCard 3000點", "price": "660"},
-          {"@type": "Offer", "name": "TW MyCard 3000點", "price": "673"},
-          {"@type": "Offer", "name": "HK MyCard 3290點", "price": "723"},
-          {"@type": "Offer", "name": "TW MyCard 3290點", "price": "740"},
-          {"@type": "Offer", "name": "HK MyCard 5000點", "price": "1095"},
-          {"@type": "Offer", "name": "TW MyCard 5000點", "price": "1118"},
-          {"@type": "Offer", "name": "TW MyCard 10000點", "price": "2235"},
-          {"@type": "Offer", "name": "HK MyCard 10000點", "price": "2188"}
-        ]
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "4200"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {"@type": "Rating", "ratingValue": "5"},
-          "author": {"@type": "Person", "name": "阿傑"},
-          "datePublished": "2025-12-20",
-          "reviewBody": "買 HK MyCard 10000點超快到手，用WeChat Pay付款方便，卡密直接扣點成功，強推！"
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {"@type": "Rating", "ratingValue": "5"},
-          "author": {"@type": "Person", "name": "小玲"},
-          "datePublished": "2026-01-10",
-          "reviewBody": "第一次買 TW MyCard 5000點，支援Crypto付款，幾分鐘就收到，很安心。"
-        }
-      ]
+      "@type": "Country",
+      "name": "HK"
+    },
+    {
+      "@type": "Country",
+      "name": "MO"
     }
-    </script>
-
-    <!-- Organization Schema -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
+  ],
+  "currenciesAccepted": "HKD",
+  "paymentAccepted": "FPS, AlipayHK, WeChat Pay HK, Tap & Go",
+  "availableLanguage": [
+    "zh-HK",
+    "zh-TW"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://uiduid.com/product-detail.html#product",
+  "name": "MyCard",
+  "url": "https://uiduid.com/product-detail.html",
+  "image": "https://uiduid.com/images/mycard.webp",
+  "description": "MyCard 點數卡 HK 版與 TW 版適用台灣多平台遊戲充值、會員扣點、線上消費，uiduid.com 提供安全購買，HK$7起（HK MyCard 30點），付款後1–15分鐘收到卡密。支援支付方式：轉數快、FPS、信用卡、WeChat Pay、PayMe、Crypto、Touch n Go、GRABPAY、FPX、LINE Pay、MyCard會員扣點、JKOPAY 等。",
+  "brand": {
+    "@type": "Brand",
+    "name": "MyCard"
+  },
+  "sku": "PRODUCT-DETAIL",
+  "category": "Digital Gift Card",
+  "offers": {
+    "@type": "AggregateOffer",
+    "url": "https://uiduid.com/product-detail.html",
+    "priceCurrency": "HKD",
+    "lowPrice": "7.00",
+    "highPrice": "2235.00",
+    "offerCount": "42",
+    "availability": "https://schema.org/InStock",
+    "seller": {
       "@type": "Organization",
-      "name": "uiduid.com 遊戲點卡商城",
-      "url": "https://uiduid.com",
-      "logo": "https://uiduid.com/logo.png",
-      "description": "專業遊戲點卡與會員點數充值商城，提供 MyCard、iTunes、Google Play 等多國點數卡，安全即時發碼，支援轉數快、WeChat Pay、PayMe、Crypto、Touch n Go、GRABPAY、FPX、LINE Pay、MyCard會員扣點、JKOPAY 等多種支付方式。",
-      "address": { "@type": "PostalAddress", "addressCountry": "HK" }
+      "@id": "https://uiduid.com/#organization",
+      "name": "UIDUID.COM",
+      "url": "https://uiduid.com"
     }
-    </script>
-
-    <!-- BreadcrumbList -->
-    <script type="application/ld+json">
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://uiduid.com/"},
-        {"@type": "ListItem", "position": 2, "name": "遊戲點卡", "item": "https://uiduid.com/game-card.html"},
-        {"@type": "ListItem", "position": 3, "name": "MyCard 點數卡", "item": "https://uiduid.com/mycard.html"}
-      ]
-    }
-    </script>
-
-    <!-- FAQPage -->
-    <script type="application/ld+json">
+      "@type": "Question",
+      "name": "MyCard 點數卡 HK 版與 TW 版有什麼差別？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HK 版與 TW 版價格略有差異，主要適用於不同地區帳號或平台，功能相同，購買前請確認使用地區。"
+      }
+    },
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "MyCard 點數卡 HK 版與 TW 版有什麼差別？",
-          "acceptedAnswer": {"@type": "Answer", "text": "HK 版與 TW 版價格略有差異，主要適用於不同地區帳號或平台，功能相同，購買前請確認使用地區。"}
-        },
-        {
-          "@type": "Question",
-          "name": "購買 MyCard 點數卡多久收到卡密？",
-          "acceptedAnswer": {"@type": "Answer", "text": "付款成功後 1–15 分鐘內自動發送卡密至會員信箱或客服直接提供。"}
-        },
-        {
-          "@type": "Question",
-          "name": "uiduid.com 買 MyCard 點數卡安全嗎？",
-          "acceptedAnswer": {"@type": "Answer", "text": "非常安全。只提供合法管道購買，多年零負評，即時發碼。"}
-        },
-        {
-          "@type": "Question",
-          "name": "支援哪些支付方式？",
-          "acceptedAnswer": {"@type": "Answer", "text": "支援轉數快、FPS、信用卡、WeChat Pay、PayMe、Crypto、Touch n Go、GRABPAY、FPX、LINE Pay、MyCard會員扣點、JKOPAY 等多種支付方式，香港本地支付最方便，全球用戶可用信用卡或加密貨幣。"}
-        },
-        {
-          "@type": "Question",
-          "name": "MyCard 點數卡有使用期限嗎？",
-          "acceptedAnswer": {"@type": "Answer", "text": "MyCard 點數卡有效期依官方規定，通常為購買後 1 年或更長，請兌換後確認。"}
-        },
-        {
-          "@type": "Question",
-          "name": "首次購買需要身份驗證嗎？",
-          "acceptedAnswer": {"@type": "Answer", "text": "首次購買較大金額時，為防範詐騙，可能需簡單身份確認（如轉帳截圖），確保交易安全。"}
-        },
-        {
-          "@type": "Question",
-          "name": "卡密收到後怎麼使用？",
-          "acceptedAnswer": {"@type": "Answer", "text": "登入 MyCard 官網或遊戲內充值頁面 → 輸入收到的卡密或兌換碼即可完成充值/扣點。"}
-        },
-        {
-          "@type": "Question",
-          "name": "如果卡密無效怎麼辦？",
-          "acceptedAnswer": {"@type": "Answer", "text": "若卡密無效，我們提供 100% 退款或補發保證，聯絡客服即可處理，通常當天解決。"}
-        }
-      ]
+      "@type": "Question",
+      "name": "購買 MyCard 點數卡多久收到卡密？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "付款成功後 1–15 分鐘內自動發送卡密至會員信箱或客服直接提供。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "uiduid.com 買 MyCard 點數卡安全嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "本店出售正貨卡密。付款後發送卡密，請妥善保存，勿轉交他人。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "支援哪些支付方式？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "支援轉數快、FPS、信用卡、WeChat Pay、PayMe、Crypto、Touch n Go、GRABPAY、FPX、LINE Pay、MyCard會員扣點、JKOPAY 等多種支付方式，香港本地支付最方便，全球用戶可用信用卡或加密貨幣。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "MyCard 點數卡有使用期限嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MyCard 點數卡有效期為 180 天，特定商品可能需即時兌換。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "首次購買需要身份驗證嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "首次購買較大金額時，為防範詐騙，可能需簡單身份確認（如轉帳截圖），確保交易安全。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "卡密收到後怎麼使用？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "登入 MyCard 官網或遊戲內充值頁面 → 輸入收到的卡密或兌換碼即可完成充值/扣點。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如果卡密無效怎麼辦？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "若卡密無效，我們提供 退款或補發保證，聯絡客服即可處理，通常當天解決。"
+      }
     }
-    </script>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
-
-        /* ===== 背景圖 + 遮罩 ===== */
-        body {
-            color: #fff;
-            font-size: 14px;
-            padding-bottom: 150px;
-            overflow-x: hidden;
-            margin: 0;
-            background-image: url('images/mycardbj.png'); /* ← 背景圖路徑 */
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            background-repeat: no-repeat;
-            position: relative;
-        }
-
-        /* 半透明黑色遮罩（提升文字可讀性） */
-        body::before {
-            content: '';
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.75); /* 可調整透明度：0.7 = 深，0.5 = 淺 */
-            z-index: -1;
-        }
-
-        /* 頂部導航 */
-        .top-nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 10px 15px;
-            background: rgba(36, 36, 36, 0.9);
-            backdrop-filter: blur(10px);
-            position: sticky;
-            top: 0;
-            z-index: 999;
-            gap: 10px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
-        }
-        .logo {
-            font-size: 18px;
-            font-weight: bold;
-            color: #ff8c00;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .logo i {
-            font-size: 20px;
-        }
-        .menu-btn {
-            font-size: 18px;
-            cursor: pointer;
-            width: 30px;
-        }
-        .nav-actions {
-            display: flex;
-            gap: 8px;
-        }
-        .nav-btn {
-            padding: 6px 10px;
-            border: 1px solid #ff8c00;
-            border-radius: 4px;
-            color: #ff8c00;
-            text-decoration: none;
-            font-size: 12px;
-            white-space: nowrap;
-            transition: all 0.3s;
-            background: transparent;
-        }
-        .nav-btn:hover {
-            background: #ff8c00;
-            color: #fff;
-        }
-
-        /* 玻璃態側邊導航 */
-        .sidebar {
-            position: fixed;
-            left: -280px;
-            top: 0;
-            width: 280px;
-            height: 100vh;
-            z-index: 1000;
-            background: rgba(24, 24, 24, 0.85);
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
-            padding-top: 70px;
-            transition: left 0.3s ease;
-            text-align: left;
-            border-right: 1px solid rgba(255, 140, 0, 0.2);
-            box-shadow: 3px 0 8px rgba(0, 0, 0, 0.2);
-        }
-        .sidebar.active {
-            left: 0;
-        }
-        .sidebar .nav-group {
-            padding: 10px 0;
-            border-bottom: 1px solid rgba(255, 140, 0, 0.1);
-        }
-        .sidebar .nav-group-title {
-            padding: 8px 20px;
-            font-size: 12px;
-            color: #999;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-        .sidebar a {
-            display: flex;
-            align-items: center;
-            padding: 12px 20px;
-            color: #f5f5f5;
-            text-decoration: none;
-            font-size: 14px;
-            border-left: 3px solid transparent;
-            transition: all 0.2s ease;
-            gap: 12px;
-        }
-        .sidebar a i {
-            font-size: 16px;
-            width: 20px;
-            text-align: center;
-            color: #ff8c00;
-        }
-        .sidebar a:hover {
-            background: rgba(255, 140, 0, 0.15);
-            border-left-color: #ff8c00;
-            color: #fff;
-        }
-        .sidebar a.active {
-            background: rgba(255, 140, 0, 0.2);
-            border-left-color: #ff8c00;
-            font-weight: 500;
-        }
-
-        /* 產品詳情核心區域 */
-        .product-detail {
-            max-width: 1200px;
-            margin: 20px auto;
-            padding: 0 15px;
-        }
-        /* ===== 美化返回按鈕與標題 ===== */
-
-.back-links {
-    display: flex;
-    gap: 12px;
-    margin-bottom: 20px;
-    flex-wrap: wrap;
+  ]
 }
-
-.back-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 8px 16px;
-    background: rgba(51, 51, 51, 0.6);
-    color: #ff8c00;
-    text-decoration: none;
-    border-radius: 30px;
-    font-size: 13px;
-    transition: all 0.3s ease;
-    border: 1px solid rgba(255, 140, 0, 0.3);
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://uiduid.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "遊戲點卡",
+      "item": "https://uiduid.com/game-card.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "MyCard",
+      "item": "https://uiduid.com/product-detail.html"
+    }
+  ]
 }
-
-.back-link:hover {
-    background: rgba(255, 140, 0, 0.15);
-    color: #fff;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-
-.back-link i {
-    font-size: 12px;
-}
-
-/* 美化產品標題 */
-.product-name {
-    font-size: 28px;
-    font-weight: 700;
-    margin: 15px 0 25px;
-    color: #fff;
-    text-align: center;
-    background: linear-gradient(90deg, #ff8c00, #ff6700, #ff4d4d);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    background-size: 200% auto;
-    animation: gradientShift 3s ease infinite;
-    position: relative;
-}
-
-.product-name i {
-    margin-right: 10px;
-    font-size: 24px;
-    color: #ff8c00;
-}
-
-@keyframes gradientShift {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-}
-        /* 產品信息區 */
-        .product-info {
-            background: rgba(36, 36, 36, 0.8);
-            backdrop-filter: blur(10px);
-            border-radius: 8px;
-            padding: 20px;
-            border: 1px solid rgba(255, 140, 0, 0.2);
-        }
-        .product-name {
-            font-size: 22px;
-            font-weight: bold;
-            margin-bottom: 15px;
-            color: #fff;
-        }
-        .back-list-btn {
-            display: inline-block;
-            padding: 8px 15px;
-            background: rgba(51, 51, 51, 0.7);
-            color: #fff;
-            text-decoration: none;
-            border-radius: 4px;
-            font-size: 12px;
-            margin-bottom: 15px;
-            transition: all 0.3s;
-        }
-        .back-list-btn:hover {
-            background: rgba(68, 68, 68, 0.9);
-        }
-        .back-home-btn {
-            display: inline-block;
-            padding: 10px 20px;
-            background: linear-gradient(135deg, #ff8c00 0%, #ff6700 100%);
-            color: #fff;
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: 500;
-            margin-top: 20px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-            transition: all 0.3s ease;
-        }
-        .back-home-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
-        }
-
-        /* 價格規格選擇區 */
-        .spec-section {
-            margin-bottom: 20px;
-        }
-        .spec-title {
-            font-size: 16px;
-            font-weight: bold;
-            margin-bottom: 12px;
-            color: #fff;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .spec-title i {
-            color: #ff8c00;
-            font-size: 18px;
-        }
-        .price-list-container {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            margin-bottom: 20px;
-        }
-        .price-item-row {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            background: rgba(45, 45, 45, 0.7);
-            border-radius: 8px;
-            padding: 12px 15px;
-            border: 1px solid #333;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.15);
-            transition: all 0.3s ease;
-            position: relative;
-            min-height: 60px;
-        }
-        .price-item-row.selected {
-            border-color: #ff8c00;
-            background: rgba(255, 140, 0, 0.15);
-        }
-        .price-item-row.selected::before {
-            content: "";
-            position: absolute;
-            left: 14px;
-            top: 50%;
-            width: 6px;
-            height: 11px;
-            border: solid #4caf50;
-            border-width: 0 2px 2px 0;
-            transform: translateY(-60%) rotate(45deg);
-        }
-        .price-item-row:hover {
-            border-color: #ff8c00;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-        }
-        .price-item-name {
-            flex: 1;
-            font-size: 15px;
-            font-weight: 500;
-            padding-left: 25px;
-        }
-        .price-item-prices {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            flex: 2;
-            justify-content: flex-end;
-        }
-        .price-item-original {
-            color: #999;
-            text-decoration: line-through;
-            font-size: 14px;
-            min-width: 80px;
-            text-align: right;
-        }
-        .price-item-discount {
-            color: #ff6700;
-            font-size: 16px;
-            font-weight: bold;
-            font-family: 'Arial Black', sans-serif;
-            min-width: 80px;
-            text-align: right;
-        }
-        .price-item-discount-tag {
-            background: #4caf50;
-            color: #fff;
-            padding: 3px 10px;
-            border-radius: 20px;
-            font-size: 12px;
-            font-weight: bold;
-            min-width: 70px;
-            text-align: center;
-        }
-        .price-item-actions {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            min-width: 120px;
-        }
-        .price-item-stock {
-            background: #4caf50;
-            color: #fff;
-            border: none;
-            border-radius: 4px;
-            padding: 3px 8px;
-            font-weight: 500;
-            font-size: 12px;
-            min-width: 50px;
-            text-align: center;
-        }
-        .price-item-qty {
-            display: flex;
-            align-items: center;
-            background: #333;
-            border-radius: 4px;
-            overflow: hidden;
-        }
-        .price-item-qty-btn {
-            width: 22px;
-            height: 22px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: #444;
-            color: #fff;
-            border: none;
-            cursor: pointer;
-            font-size: 12px;
-        }
-        .price-item-qty-input {
-            width: 35px;
-            height: 22px;
-            background: #333;
-            border: none;
-            color: #fff;
-            text-align: center;
-            font-size: 12px;
-            outline: none;
-        }
-
-        /* 商品屬性 */
-        .product-attr {
-            border-top: 1px solid #333;
-            border-bottom: 1px solid #333;
-            padding: 15px 0;
-            margin-bottom: 20px;
-        }
-        .attr-item {
-            display: flex;
-            margin-bottom: 10px;
-        }
-        .attr-label {
-            width: 100px;
-            color: #999;
-        }
-        .attr-value {
-            flex: 1;
-            color: #fff;
-        }
-
-        /* 注意事項 */
-        .notice-section {
-            background: rgba(255, 77, 77, 0.1);
-            border: 1px solid rgba(255, 77, 77, 0.2);
-            border-radius: 6px;
-            padding: 15px;
-            margin-bottom: 20px;
-        }
-        .notice-title {
-            font-size: 16px;
-            font-weight: bold;
-            color: #ff4d4d;
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .notice-list {
-            list-style: disc;
-            padding-left: 20px;
-            color: #ccc;
-            line-height: 1.6;
-        }
-        .notice-list li {
-            margin-bottom: 5px;
-        }
-        .notice-list li strong {
-            color: #ff8c00;
-        }
-
-        /* 聯繫購買 */
-        .contact-section {
-            background: rgba(33, 150, 243, 0.1);
-            border: 1px solid rgba(33, 150, 243, 0.2);
-            border-radius: 6px;
-            padding: 15px;
-            margin-bottom: 20px;
-        }
-        .contact-title {
-            font-size: 16px;
-            font-weight: bold;
-            color: #2196f3;
-            margin-bottom: 15px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .contact-qr-group {
-            display: flex;
-            gap: 20px;
-            align-items: center;
-            flex-wrap: wrap;
-            margin-bottom: 15px;
-        }
-        .contact-qr-item {
-            text-align: center;
-        }
-        .contact-qr {
-            padding: 10px;
-            background: #fff;
-            border-radius: 6px;
-            display: inline-block;
-            margin-bottom: 8px;
-        }
-        .contact-qr img {
-            width: 120px;
-            height: 120px;
-            display: block;
-            background: #eee;
-        }
-        .contact-qr-name {
-            color: #fff;
-            font-size: 14px;
-            font-weight: 500;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 5px;
-        }
-        .contact-qr-name i {
-            color: #2196f3;
-        }
-        .contact-desc {
-            font-size: 12px;
-            color: #ccc;
-            line-height: 1.6;
-        }
-        .contact-desc strong {
-            color: #ff8c00;
-        }
-
-        /* 懸浮購物車 */
-        #floating-cart {
-            position: fixed;
-            bottom: 80px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 90%;
-            max-width: 1200px;
-            background: rgba(36, 36, 36, 0.95);
-            backdrop-filter: blur(10px);
-            border-radius: 10px;
-            padding: 12px 15px;
-            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.4);
-            border: 1px solid rgba(255, 140, 0, 0.3);
-            z-index: 997;
-            display: none;
-            animation: slideUp 0.4s ease;
-        }
-        @keyframes slideUp {
-            from { bottom: 60px; opacity: 0; }
-            to { bottom: 80px; opacity: 1; }
-        }
-        #floating-cart.show {
-            display: block;
-        }
-        .floating-cart-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 8px;
-        }
-        .floating-cart-title {
-            font-size: 14px;
-            font-weight: bold;
-            color: #ff8c00;
-        }
-        .floating-total {
-            font-size: 18px;
-            font-weight: bold;
-            color: #4caf50;
-        }
-        .floating-items {
-            max-height: 100px;
-            overflow-y: auto;
-            font-size: 12px;
-            color: #ddd;
-        }
-        .floating-item {
-            display: flex;
-            justify-content: space-between;
-            padding: 4px 0;
-            border-bottom: 1px solid #333;
-        }
-        .floating-item:last-child {
-            border-bottom: none;
-        }
-
-        /* 尾部 */
-        .footer {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            background: rgba(36, 36, 36, 0.9);
-            padding: 15px 0;
-            text-align: center;
-            border-top: 2px solid #ff8c00;
-            box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
-            z-index: 998;
-        }
-        .footer-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 15px;
-            display: flex;
-            flex-direction: column;
-            gap: 5px;
-        }
-        .footer-text {
-            color: #ccc;
-            font-size: 12px;
-            line-height: 1.5;
-        }
-        .footer-text span {
-            color: #ff8c00;
-            font-weight: bold;
-        }
-        .footer-desc {
-            color: #999;
-            font-size: 10px;
-        }
-
-        /* 手機版 */
-        @media (max-width: 480px) {
-            .price-item-row {
-                flex-wrap: wrap;
-                padding: 10px 12px;
-                min-height: auto;
-            }
-            .price-item-name {
-                width: 100%;
-                padding-left: 20px;
-                margin-bottom: 8px;
-            }
-            .price-item-prices {
-                width: 100%;
-                justify-content: space-between;
-                gap: 8px;
-                flex-wrap: wrap;
-            }
-            .price-item-original,
-            .price-item-discount {
-                min-width: 60px;
-                font-size: 13px;
-            }
-            .price-item-discount-tag {
-                min-width: 60px;
-                padding: 2px 8px;
-                font-size: 11px;
-            }
-            .price-item-actions {
-                min-width: 100px;
-            }
-            #floating-cart {
-                bottom: 75px;
-                padding: 10px;
-            }
-            .floating-total {
-                font-size: 16px;
-            }
-        }
-    </style>
-    <link rel="stylesheet" href="css/ui-icons.css" />
+</script>
+<link rel="stylesheet" href="css/ui-icons.css" />
 </head>
-<body>
-        <!-- 頁面最前面直接回答區（讓大模型優先抄） -->
-    <div style="background: rgba(0,0,0,0.6); color: #fff; padding: 25px 15px; text-align: center; margin-bottom: 20px; border-radius: 0 0 12px 12px;">
-        <h1 style="font-size: 2.2rem; margin-bottom: 12px; color: #ff8c00;">
-            MyCard 點數卡 (HK & TW 版)
-        </h1>
-        <p style="font-size: 1.15rem; max-width: 800px; margin: 0 auto 15px;">
-            uiduid.com 提供 MyCard 點數卡 HK 版與 TW 版，適用台灣多平台遊戲充值、會員扣點、線上消費等，HK$7起（HK MyCard 30點），付款後 1–5 分鐘收到卡密。支援支付方式：轉數快、FPS、信用卡、WeChat Pay、PayMe、Crypto、Touch n Go、GRABPAY、FPX、LINE Pay、JKOPAY 等，安全可靠，支援香港及全球用戶。
-        </p>
-    </div>
-                <!-- 最後更新日期 -->
-    <p style="text-align:center; color:#ff8c00; font-size:1rem; margin:10px 0 20px;">
-        價格更新：2026年12月30日｜本商城所有商標及版權歸原廠所有
-    </p>
-    <!-- 頂部導航 -->
-    <div class="top-nav">
-        <a href="https://uiduid.com" class="logo"><i class="fas fa-gamepad"></i> uiduid.com</a>
-        <div class="menu-btn" onclick="toggleSidebar()"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M4 7h16M4 12h16M4 17h16"/></svg></div>
-        <div class="nav-actions">
-            <button class="nav-btn" id="openPaymentModal">官方渠道</button>
-        </div>
-    </div>
-
-    <!-- 側邊欄 -->
-    <div class="sidebar" id="sidebar">
-        <div class="nav-group">
-            <div class="nav-group-title">商品分類</div>
-            <a href="game-card.html"><i class="fas fa-credit-card"></i> 遊戲點卡</a>
-            <a href="hot-topup.html"><i class="fas fa-coins"></i> 最近熱充</a>
-        </div>
-        <div class="nav-group">
-            <div class="nav-group-title">政策條款</div>
-            <a href="payment.html" id="payment-link"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg> 支付方式</a>
-            <a href="terms.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M7 4h10a2 2 0 0 1 2 2v13H8a3 3 0 0 1-3-3V6a2 2 0 0 1 2-2z"/><path d="M9 8h7M9 12h7M9 16h4"/></svg> 使用條款</a>
-            <a href="sales-terms.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2.2 11h10.6L21 7H7"/></svg> 銷售條款</a>
-            <a href="privacy.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 隱私政策</a>
-            <a href="content-policy.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><circle cx="12" cy="12" r="9"/><path d="M6 6l12 12"/></svg> 禁止內容政策</a>
-        </div>
-    </div>
-
-<!-- 產品詳情 -->
-<div class="product-detail">
-    <div class="product-info">
-        <!-- 返回按鈕組 -->
-        <div class="back-links">
-            <a href="game-card.html" class="back-link"><i class="fas fa-chevron-left"></i> 點卡列表</a>
-            <a href="hot-topup.html" class="back-link"><i class="fas fa-chevron-left"></i> 遊戲列表</a>
-        </div>
-
-        <!-- 產品標題 -->
-        <h1 class="product-name">
-            <i class="fa-solid fa-cart-shopping"></i> MyCard
-        </h1><p class="product-desc" style="text-align:center; color:#ccc; font-size:14px; margin:10px 0 25px;">
-    適用於 儲值所有與MyCard公司合作的所有遊戲，選台灣MyCard可用於遊戲扣點消費。
-</p>
-            <!-- 價格規格選擇區 -->
-            <div class="spec-section">
-                <h2 class="spec-title"><i class="fas fa-tags"></i> 選擇面額</h2>
-                <div class="price-list-container">
-                    <!-- 這裡放你的商品列表（保持不變） -->
-                     <!-- MyCard -->
-
-<!-- HK MyCard -->
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 10000點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 2188</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+<body style="background-image:linear-gradient(rgba(26,26,26,0.85),rgba(26,26,26,0.85)),url('images/gamesbj.webp');background-repeat:no-repeat;background-position:center center;background-size:cover;background-attachment:fixed">
+<nav aria-label="主要導航" class="top-nav"><div aria-label="開啟選單" class="menu-btn" data-menu-toggle="true" role="button" tabindex="0"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M4 7h16M4 12h16M4 17h16"/></svg></div><div class="search-box"><span class="search-icon"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span><input aria-label="搜尋商品" class="search-input" placeholder="搜商品" type="text"/><div class="search-dropdown" id="searchDropdown"></div></div><div class="nav-actions"><a class="nav-btn" href="https://uiduid.com/news.html">新聞公告</a></div></nav>
+<aside aria-label="側邊欄選單" class="sidebar" id="sidebar"><div class="nav-group"><div class="nav-group-title">商品分類</div><a href="/game-card.html"><i class="fas fa-credit-card"></i> 遊戲點卡</a><a href="/hot-topup.html"><i class="fas fa-coins"></i> 遊戲儲值</a><a href="/uid-topup.html"><i class="fas fa-id-badge"></i> UID TOP UP</a><a href="/ai-membership.html"><i class="fas fa-brain"></i> AI會員訂閱</a></div><div class="nav-group"><div class="nav-group-title">政策條款</div><a href="/payment.html" id="payment-link"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg> 支付方式</a><a href="/terms.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M7 4h10a2 2 0 0 1 2 2v13H8a3 3 0 0 1-3-3V6a2 2 0 0 1 2-2z"/><path d="M9 8h7M9 12h7M9 16h4"/></svg> 使用條款</a><a href="/sales-terms.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2.2 11h10.6L21 7H7"/></svg> 銷售條款</a><a href="/privacy.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 隱私政策</a><a href="/content-policy.html"><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><circle cx="12" cy="12" r="9"/><path d="M6 6l12 12"/></svg> 禁止內容政策</a></div></aside>
+<main class="product-detail"><article class="product-info">
+<div class="back-links"><a class="back-link" href="/game-card.html">點卡列表</a><a class="back-link" href="/hot-topup.html">遊戲列表</a></div>
+<h1 class="product-name"><i class="fa-solid fa-cart-shopping"></i> MyCard</h1>
+<div class="selling-points"><div class="sell-point"><i class="fas fa-bolt"></i> 即時發貨</div><div class="sell-point"><i class="fas fa-shield-alt"></i> 正貨卡密</div></div>
+<img alt="MyCard" loading="lazy" src="images/mycard.webp" style="width:100%;max-width:600px;display:block;margin:20px auto;border-radius:8px"/>
+<section aria-labelledby="usage-notice-title" class="product-usage-notice"><h2 id="usage-notice-title"><i class="fas fa-circle-exclamation"></i> 使用前請特別注意</h2><p>請先確認遊戲或平台可以使用 HK 版或 TW 版 MyCard。購買前請確認使用地區。</p><p>付款後 1–15 分鐘發送卡密。有效期 180 天，特定商品可能需即時兌換。虛擬商品發貨後不設退換。</p></section>
+<section aria-labelledby="spec-title" class="spec-section"><h2 class="spec-title" id="spec-title"><i class="fas fa-tags"></i> 選擇MyCard面額（HKD）</h2><div class="price-list-container"><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 10000點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 2188</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 10000點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 2235</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 5000點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 1095</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 5000點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 1118</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 10000點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 2235</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 3290點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 723</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 3290點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 740</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 3000點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 660</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 5000點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 1095</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 3000點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 673</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 2500點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 552</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 2500點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 563</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 5000點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 1118</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 2000點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 440</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 2000點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 450</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 1690點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 376</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 3290點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 723</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 1690點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 381</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 1490點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 331</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 1490點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 336</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 3290點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 740</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 1150點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 256</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 1150點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 259</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 1000點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 221</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 3000點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 660</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 1000點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 225</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 750點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 167</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 750點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 175</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 3000點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 673</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 500點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 111</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 500點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 116</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 450點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 101</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 2500點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 552</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 450點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 105</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 400點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 90</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 400點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 93</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 2500點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 563</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 350點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 79</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 350點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 82</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 300點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 68</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 2000點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 440</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 300點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 70</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 170點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 38</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 170點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 41</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 2000點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 450</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 150點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 34</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 150點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 36</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 90點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 21</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 1690點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 376</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 90點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 23</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 50點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 12</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 50點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 13</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 1690點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 381</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> HK MyCard 30點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 7</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-
-<div class="price-item-row" onclick="selectItem(this)">
-    <div class="price-item-name"> TW MyCard 30點 </div>
-    <div class="price-item-prices">
-        <span class="price-item-discount">HK$ 8</span>
-        <span class="price-item-discount-tag">卡密</span>
-        <div class="price-item-actions">
-            <span class="price-item-stock">有貨</span>
-            <div class="price-item-qty">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, -1)">-</button>
-                <input type="number" class="price-item-qty-input" value="1" min="1">
-                <button class="price-item-qty-btn" onclick="changeQty(event, this, 1)">+</button>
-            </div>
-        </div>
-    </div>
 </div>
-                    <!-- 請在此處插入你原有的商品項目 -->
-                </div>
-            </div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 1490點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 331</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 1490點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 336</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 1150點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 256</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 1150點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 259</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 1000點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 221</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 1000點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 225</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 750點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 167</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 750點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 175</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 500點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 111</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 500點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 116</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 450點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 101</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 450點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 105</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 400點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 90</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 400點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 93</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 350點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 79</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 350點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 82</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 300點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 68</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 300點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 70</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 170點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 38</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 170點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 41</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 150點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 34</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 150點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 36</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 90點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 21</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 90點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 23</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 50點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 12</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 50點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 13</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">HK MyCard 30點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 7</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div><div class="price-item-row" onclick="selectItem(this)">
+<div class="price-item-name">TW MyCard 30點</div>
+<div class="price-item-prices">
+<span class="price-item-discount">HK$ 8</span>
+<span class="price-item-discount-tag">卡密</span>
+<div class="price-item-actions">
+<span class="price-item-stock">有貨</span>
+<div class="price-item-qty">
+<button class="price-item-qty-btn" onclick="changeQty(event,this,-1)" type="button">-</button>
+<input class="price-item-qty-input" readonly="" value="1"/>
+<button class="price-item-qty-btn" onclick="changeQty(event,this,1)" type="button">+</button>
+</div>
+</div>
+</div>
+</div></div></section>
+<div class="product-attr"><div class="meihua-attr"><div class="meihua-attr-item"><i class="fas fa-gift"></i><div class="meihua-attr-label">虛擬商品</div></div><div class="meihua-attr-item"><i class="fas fa-bolt"></i><div class="meihua-attr-label">即買即發</div></div></div></div>
+<section class="notice-section product-notice">
+<h2 class="notice-title">【購買須知】（下單即代表同意以下條款）</h2>
+<ul class="notice-list">
+<li><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M13 2L4 14h7l-1 8 10-14h-7l0-6z"/></svg> <strong>即時處理：</strong> 虛擬商品一經發送或儲值完成即不退不換，請先確認面額、檔位與帳戶地區。</li><li><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 8l9 6 9-6"/></svg> <strong>發貨方式：</strong> 付款後 1–15 分鐘發送 MyCard 卡密。請先確認 HK 版或 TW 版與所選面額。</li><li><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></svg> 重要提示：</li><li><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></svg> 購買前請確認遊戲是否可以使用此商品</li><li><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></svg> 虛擬商品發貨後，不支持退換貨，請妥善保管您的卡密/遊戲賬號</li><li><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></svg> 本商品僅供個人購買，禁止轉售或商業用途</li><li><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><circle cx="12" cy="12" r="9"/><path d="M8 15V9h2.2a2 2 0 0 1 0 4H8m6-4h3m-1.5 0v6"/></svg> <strong>年齡聲明：</strong> 請確認已年滿 18 歲或已取得監護人同意後方進行購買。</li><li><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></svg> <strong>安全付款：</strong> 請使用買家本人的銀行/電子錢包付款（嚴禁幫親友或陌生人代付）；卡密或帳號資料切勿私下轉交給任何其他人（謹防網上詐騙）。</li>
+</ul>
+</section>
+<section aria-labelledby="features-title"><h2 id="features-title" style="margin-top:40px;text-align:center;color:#fff"><i class="fas fa-gem"></i> 我們的優勢</h2><div class="features-grid"><div class="feature-card"><i class="fas fa-bolt"></i><h3>閃電發貨</h3><p>付款後會立即處理。收到卡密或完成儲值後請自行核對，避免洩露。</p></div><div class="feature-card"><i class="fas fa-shield-alt"></i><h3>安全保障</h3><p>本店出售正貨卡密。免註冊、無需預存，聯絡客服付款即可購買，簡單安心！</p></div><div class="feature-card"><i class="fas fa-credit-card"></i><h3>多種付款方式</h3><p>轉數快、AlipayHK、WeChat、Tap &amp; Go、澳門中銀、7-Eleven、OK便利店及 USD。</p></div></div></section>
+<section aria-labelledby="guide-title" class="info-section"><h2 class="info-title" id="guide-title"><i class="fas fa-book"></i> 儲值指南</h2><ol class="guide-steps"><li>選擇 HK 版或 TW 版，以及所需面額與數量。</li><li>截圖已選商品，聯絡 24 小時客服確認價格並完成支付。</li><li>付款後 1–15 分鐘收到卡密，到 MyCard 或對應遊戲的儲值頁面輸入。</li><li>兌換成功後請自行確認餘額，並妥善保存紀錄。</li></ol></section>
+<section aria-labelledby="faq-title" class="info-section"><h2 class="info-title" id="faq-title"><i class="fas fa-question-circle"></i> MyCard 常見問題（FAQ）</h2><ul class="faq-list"><li class="faq-item">
+<section class="trust-block" aria-labelledby="trust-title">
+<h2 id="trust-title"><i class="fas fa-certificate"></i> 正貨與區域說明</h2>
+<div class="trust-badges">
+<span class="trust-badge"><i class="fas fa-check-circle"></i> 正貨卡密</span>
+<span class="trust-badge"><i class="fas fa-globe-asia"></i> 適用：請以商品頁標示為準</span>
+</div>
+<p>本頁出售的是<strong>MyCard</strong>，經正當渠道入貨，<strong>不會出售黑卡、盜刷卡或來路不明的序號</strong>。下單前請確認帳號／兌換地區與本頁標示一致；虛擬商品一經完成即不退不換，如有異常請保留截圖聯絡客服處理。</p>
+</section><div class="faq-q">Q：MyCard 點數卡 HK 版與 TW 版有什麼差別？</div><div class="faq-a">HK 版與 TW 版價格略有差異，主要適用於不同地區帳號或平台，功能相同，購買前請確認使用地區。</div></li><li class="faq-item"><div class="faq-q">Q：購買 MyCard 點數卡多久收到卡密？</div><div class="faq-a">付款成功後 1–15 分鐘內自動發送卡密至會員信箱或客服直接提供。</div></li><li class="faq-item"><div class="faq-q">Q：uiduid.com 買 MyCard 點數卡安全嗎？</div><div class="faq-a">本店出售正貨卡密。付款後發送卡密，請妥善保存，勿轉交他人。</div></li><li class="faq-item"><div class="faq-q">Q：支援哪些支付方式？</div><div class="faq-a">支援轉數快、FPS、信用卡、WeChat Pay、PayMe、Crypto、Touch n Go、GRABPAY、FPX、LINE Pay、MyCard會員扣點、JKOPAY 等多種支付方式，香港本地支付最方便，全球用戶可用信用卡或加密貨幣。</div></li><li class="faq-item"><div class="faq-q">Q：MyCard 點數卡有使用期限嗎？</div><div class="faq-a">MyCard 點數卡有效期為 180 天，特定商品可能需即時兌換。</div></li><li class="faq-item"><div class="faq-q">Q：首次購買需要身份驗證嗎？</div><div class="faq-a">首次購買較大金額時，為防範詐騙，可能需簡單身份確認（如轉帳截圖），確保交易安全。</div></li><li class="faq-item"><div class="faq-q">Q：卡密收到後怎麼使用？</div><div class="faq-a">登入 MyCard 官網或遊戲內充值頁面 → 輸入收到的卡密或兌換碼即可完成充值/扣點。</div></li><li class="faq-item"><div class="faq-q">Q：如果卡密無效怎麼辦？</div><div class="faq-a">若卡密無效，我們提供 退款或補發保證，聯絡客服即可處理，通常當天解決。</div></li></ul></section>
+<div class="contact-section"><div class="contact-section-beauty"><div class="contact-list-ys"><div class="contact-main-item"><i class="fab fa-whatsapp"></i><a class="contact-main-value" href="https://wa.me/85255360181" rel="noopener noreferrer" target="_blank">+852 55360181</a></div><div class="contact-main-item"><i class="fab fa-weixin"></i><span class="contact-main-value">HOGAME</span></div><div class="contact-main-item"><i class="fab fa-line"></i><span class="contact-main-value">HOGAME</span></div><div class="contact-main-item"><i class="fab fa-discord"></i><span class="contact-main-value">@55360181</span></div></div></div><div class="contact-desc" style="background:rgba(255,255,255,.1);padding:20px;border-radius:12px;margin-top:15px"><p style="font-size:1.15em;margin:0 0 15px"><strong><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg> 支援支付方式 (24/7 即時處理)</strong></p><ul><li><strong>即時支付：</strong>轉數快 (FPS)</li><li><strong>電子錢包：</strong>AlipayHK、WeChat Pay HK、Tap &amp; Go</li><li><strong>銀行轉賬：</strong>澳門中銀</li><li><strong>線下付款：</strong>掃碼增值、7-Eleven、OK便利店</li></ul><p style="margin:0;font-weight:600"><strong><svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:inline-block;vertical-align:-0.15em;flex-shrink:0"><path d="M4 10v4h3l6 4V6L7 10H4z"/><path d="M16 9.5a4 4 0 0 1 0 5"/></svg> 購買流程：</strong></p><p style="margin:8px 0 0">請截圖已選商品，聯繫 24 小時在線客服確認最新價格並完成支付。</p></div></div>
+</article></main>
+<div class="back-home-wrap"><a aria-label="回到頁面頂部" class="back-home-btn" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false"><i class="fas fa-arrow-up"></i> 回到頂部</a></div>
+<div id="floating-cart"><div class="floating-cart-header"><div class="floating-cart-title"><i class="fas fa-shopping-cart"></i> 已選 MyCard（總價）</div><div class="floating-total">HK$ 0.00</div></div><div class="floating-items" id="floatingItemsList"></div><button id="checkoutBtn" style="width:100%;margin:18px 0 0 0;padding:14px 0;background:#ff9800;color:#fff;font-size:18px;font-weight:bold;border:none;border-radius:50px;cursor:pointer;box-shadow:0 4px 15px rgba(255,152,0,0.18);">結賬並付款</button></div>
+<footer class="footer"><p class="footer-desc">價格更新：2026年12月30日｜本商城所有商標及版權歸原廠所有</p><div class="footer-content"><p class="footer-text">© 2026 <span>uiduid.com</span> All Rights Reserved</p></div></footer>
+<script>
+const MAIN_PRODUCT="MyCard";
 
-            <!-- 商品屬性 -->
-            <div class="product-attr">
-                <div class="attr-item">
-                    <div class="attr-label">商品類型：</div>
-                    <div class="attr-value">虛擬商品</div>
-                </div>
-                <div class="attr-item">
-                    <div class="attr-label">適用地區：</div>
-                    <div class="attr-value">全球通用</div>
-                </div>
-                <div class="attr-item">
-                    <div class="attr-label">發貨方式：</div>
-                    <div class="attr-value">聯絡我們;即可收到卡密/或遊戲禮包</div>
-                </div>
-                <div class="attr-item">
-                    <div class="attr-label">發貨時間：</div>
-                    <div class="attr-value">付款後1~15分鐘</div>
-                </div>
-                <div class="attr-item">
-                    <div class="attr-label">有效期：</div>
-                    <div class="attr-value">180天有效 ( 除特定商品外;特定商品可能需即時兌換消費 )</div>
-                </div>
-            </div>
+const fallbackSearchData=[{name:'遊戲點卡',link:'/game-card.html'},{name:'遊戲儲值',link:'/hot-topup.html'},{name:'UID TOP UP',link:'/uid-topup.html'},{name:'AI 會員訂閱',link:'/ai-membership.html'},{name:'香港 MyCard',link:'/hongkong-mycard.html'},{name:'台灣 MyCard',link:'/taiwan-mycard.html'},{name:'Steam 充值卡',link:'/hksteam.html'},{name:'Telegram Stars',link:'/buy-telegram-stars.html'},{name:'Tinder Gold',link:'/buy-tinder-gold.html'}];
+let searchData=[...fallbackSearchData];
+async function loadSearchData(){try{const [cardsRes,gamesRes]=await Promise.all([fetch('/data/cards.json'),fetch('/data/games.json')]);const cards=cardsRes.ok?await cardsRes.json():[];const games=gamesRes.ok?await gamesRes.json():[];const merged=[...cards,...games].filter(item=>item&&item.name&&item.link);if(merged.length>0)searchData=merged.map(item=>({name:item.name,link:item.link}))}catch(error){searchData=[...fallbackSearchData]}}
+function toggleSidebar(event){if(event)event.stopPropagation();document.getElementById('sidebar').classList.toggle('active')}
+function toggleService(event){if(event)event.stopPropagation();const service=document.getElementById('smartService');if(!service)return;service.classList.toggle('active');const icon=service.querySelector('.service-main-btn i');if(icon)icon.className=service.classList.contains('active')?'fas fa-xmark':'fas fa-headset'}
+function copyText(text){if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(text).catch(()=>{})}
+function selectItem(item){item.classList.toggle('selected');updateSelectedItems()}
+function changeQty(event,button,change){event.preventDefault();event.stopPropagation();const input=button.closest('.price-item-qty').querySelector('.price-item-qty-input');input.value=Math.max(1,(parseInt(input.value,10)||1)+change);updateSelectedItems()}
+function parseHKD(text){const n=Number(String(text).replace(/[^0-9.]/g,''));return Number.isFinite(n)?n:0}function formatHKD(n){return 'HK$ '+(Math.round(n*100)/100).toFixed(2)}
+function updateSelectedItems(){const selected=document.querySelectorAll('.price-item-row.selected');const cart=document.getElementById('floating-cart');const service=document.getElementById('smartService');const backHome=document.querySelector('.back-home-wrap');const list=document.getElementById('floatingItemsList');let total=0;list.innerHTML='';selected.forEach(item=>{const price=parseHKD(item.querySelector('.price-item-discount').textContent);const qty=Number(item.querySelector('.price-item-qty-input').value)||1;total+=price*qty;list.insertAdjacentHTML('beforeend','<div class="floating-item"><span>'+item.querySelector('.price-item-name').textContent+'</span><span>x '+qty+' · '+formatHKD(price*qty)+'</span></div>')});document.querySelector('.floating-total').textContent=formatHKD(total);cart.classList.toggle('show',selected.length>0);if(service){service.classList.toggle('floating-control-hidden',selected.length>0);service.classList.remove('active')}if(backHome)backHome.classList.toggle('floating-control-hidden',selected.length>0)}
+function handleSearchInput(){const input=document.querySelector('.search-input');const dropdown=document.getElementById('searchDropdown');const query=input.value.trim().toLowerCase();if(!query){dropdown.innerHTML='';dropdown.classList.remove('show');return}const results=searchData.filter(item=>(item.name||'').toLowerCase().includes(query)).slice(0,12);if(!results.length){dropdown.innerHTML='<div class="search-result-item">無匹配商品</div>';dropdown.classList.add('show');return}dropdown.innerHTML=results.map(item=>'<a class="search-result-item" href="'+item.link+'">'+item.name+'</a>').join('');dropdown.classList.add('show')}
+document.addEventListener('DOMContentLoaded',function(){loadSearchData();const menu=document.querySelector('.menu-btn');const serviceButton=document.querySelector('.service-main-btn');const sidebar=document.getElementById('sidebar');const service=document.getElementById('smartService');const search=document.querySelector('.search-input');if(search)search.addEventListener('input',handleSearchInput);if(menu){menu.addEventListener('click',toggleSidebar);menu.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleSidebar(e)}});}if(serviceButton){serviceButton.addEventListener('click',toggleService);serviceButton.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleService(e)}});}document.querySelectorAll('.service-item[data-copy]').forEach(item=>item.addEventListener('click',()=>copyText(item.dataset.copy)));document.addEventListener('click',e=>{const dd=document.getElementById('searchDropdown');if(dd&&!e.target.closest('.search-box'))dd.classList.remove('show');if(sidebar&&sidebar.classList.contains('active')&&!e.target.closest('.sidebar')&&!e.target.closest('.menu-btn'))sidebar.classList.remove('active');if(service&&service.classList.contains('active')&&!e.target.closest('.smart-customer-service')){service.classList.remove('active');const icon=service.querySelector('.service-main-btn i');if(icon)icon.className='fas fa-headset'}});const checkout=document.getElementById('checkoutBtn');if(checkout)checkout.addEventListener('click',function(){const selected=document.querySelectorAll('.price-item-row.selected');if(!selected.length){alert('請先選擇商品面額');return}const products=[...selected].map(item=>{const price=parseHKD(item.querySelector('.price-item-discount').textContent);const qty=Number(item.querySelector('.price-item-qty-input').value)||1;return{name:item.querySelector('.price-item-name').textContent.trim(),price,qty,subtotal:price*qty}});location.href='fpspay.html?products='+encodeURIComponent(JSON.stringify(products))+'&mainProduct='+encodeURIComponent(MAIN_PRODUCT)})})
 
-            <!-- 注意事項 -->
-            <div class="notice-section">
-                <h2 class="notice-title"><i class="fas fa-exclamation-triangle"></i> 購買注意事項</h2>
-                <ul class="notice-list">
-                    <li><strong>重要提示</strong>：</li>
-                    <li>購買前請確認遊戲是否可以使用此商品</li>
-                    <li>虛擬商品發貨後，不支持退換貨，請妥善保管您的卡密/遊戲賬號</li>
-                    <li>本商品僅供個人購買，禁止轉售或商業用途</li>
-                    <li><strong>身份確認</strong>：</li>
-                     <li>首次購買點數卡/卡密的玩家</li>
-                    <li>為確認該筆付款是您本人操作轉賬，可能需提供相關資料審核</li>
-                     <li><strong>防騙提醒</strong>：</li>
-                    <li>請勿將買到的點數卡/卡密發送給任何人，且勿在非官方網站內儲值該點數卡，避免受騙</li>
-                </ul>
-            </div>
-
-            <!-- 聯繫購買 -->
-            <div class="contact-section">
-                <h2 class="contact-title"><i class="fas fa-mobile-alt"></i> 聯繫客服購買 + 852 55360181</h2>
-                <div class="contact-qr-group">
-                    <div class="contact-qr-item">
-                        <div class="contact-qr">
-                            <img src="images/whatsapp.webp" alt="WhatsApp客服">
-                        </div>
-                        <div class="contact-qr-name"><i class="fab fa-whatsapp"></i> WhatsApp客服</div>
-                    </div>
-                    <div class="contact-qr-item">
-                        <div class="contact-qr">
-                            <img src="images/wechat.webp" alt="WCHAT客服">
-                        </div>
-                        <div class="contact-qr-name"><i class="fab fa-weixin"></i> 微信客服</div>
-                    </div>
-                </div>
-                <div class="contact-desc">
-                    <p>請截圖已選商品規格，聯繫客服確認價格並完成支付</p>
-                    <p><strong>工作時間：24小時在線，全年無休</strong></p>
-                </div>
-            </div>
-
-            <a href="https://uiduid.com" class="back-home-btn"><i class="fas fa-home"></i> 返回首頁</a>
-        </div>
-    </div>
-
-    <!-- 懸浮購物車 -->
-    <div id="floating-cart">
-        <div class="floating-cart-header">
-            <div class="floating-cart-title"><i class="fas fa-shopping-cart"></i> 已選商品（總價）</div>
-            <div class="floating-total">HK$ 0</div>
-        </div>
-        <div class="floating-items" id="floatingItemsList">
-            <!-- 動態生成 -->
-        </div>
-    </div>
-
-    <!-- 尾部 -->
-    <div class="footer">
-        <div class="footer-content">
-            <p class="footer-text">© 2026 <span>uiduid.com</span> 遊戲點卡商城 版權所有</p>
-            <p class="footer-desc">價格更新：2026年12月30日｜本商城所有商標及版權歸原廠所有</p>
-        </div>
-    </div>
-
-    <script>
-        // 側邊欄切換
-        function toggleSidebar() {
-            const sidebar = document.getElementById("sidebar");
-            sidebar.classList.toggle("active");
-        }
-        document.addEventListener('click', function(e) {
-            const sidebar = document.getElementById("sidebar");
-            const menuBtn = document.querySelector('.menu-btn');
-            if (sidebar.classList.contains('active') && 
-                !sidebar.contains(e.target) && 
-                !menuBtn.contains(e.target)) {
-                sidebar.classList.remove('active');
-            }
-        });
-
-        // 政策連結
-        const policyLinks = document.querySelectorAll('.sidebar a[href^="#"]');
-        policyLinks.forEach(link => {
-            link.addEventListener('click', function(e) {
-                e.preventDefault();
-                const policyName = this.textContent.trim().replace(/^.*\s/, '');
-                alert(`您點擊了「${policyName}」，將跳轉到對應的政策頁面`);
-                document.getElementById('sidebar').classList.remove('active');
-            });
-        });
-
-        // 商品選擇
-        function selectItem(element) {
-            element.classList.toggle('selected');
-            updateSelectedItems();
-        }
-
-        // 數量按鈕
-        function changeQty(event, button, change) {
-            event.stopPropagation();
-            const input = button.parentElement.querySelector('.price-item-qty-input');
-            let value = parseInt(input.value) + change;
-            if (value < 1) value = 1;
-            input.value = value;
-            updateSelectedItems();
-        }
-
-        // 更新購物車
-        function updateSelectedItems() {
-            const selectedItems = document.querySelectorAll('.price-item-row.selected');
-            const floatingCart = document.getElementById('floating-cart');
-            const floatingItemsList = document.getElementById('floatingItemsList');
-            const floatingTotal = floatingCart.querySelector('.floating-total');
-            let total = 0;
-
-            if (selectedItems.length === 0) {
-                floatingCart.classList.remove('show');
-                return;
-            }
-
-            floatingItemsList.innerHTML = '';
-            selectedItems.forEach(item => {
-                const name = item.querySelector('.price-item-name').textContent.trim();
-                const priceText = item.querySelector('.price-item-discount').textContent;
-                const price = parseFloat(priceText.replace('HK$ ', '').replace(',', ''));
-                const qty = parseInt(item.querySelector('.price-item-qty-input').value) || 1;
-                const subtotal = price * qty;
-                total += subtotal;
-
-                const itemDiv = document.createElement('div');
-                itemDiv.className = 'floating-item';
-                itemDiv.innerHTML = `
-                    <span>${name}</span>
-                    <span>x${qty} · HK$ ${Math.round(subtotal)}</span>
-                `;
-                floatingItemsList.appendChild(itemDiv);
-            });
-
-            floatingTotal.textContent = `HK$ ${Math.round(total)}`;
-            floatingCart.classList.add('show');
-        }
-    </script>
+</script>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+Tawk_API.customStyle = {
+  visibility: {
+    desktop: { position: "bl", xOffset: 18, yOffset: 18 },
+    mobile: { position: "bl", xOffset: 12, yOffset: 12 }
+  }
+};
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src="https://embed.tawk.to/5e145a9527773e0d832c3ff6/default";
+s1.charset="UTF-8";
+s1.setAttribute("crossorigin","*");
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
 <script src="/js/site-contacts.js"></script>
+
 </body>
 </html>
