@@ -29,15 +29,15 @@
   },
   {
     "name": "台灣MyCard",
-    "link": "hk-mycard.html"
-  },
-  {
-    "name": "香港MyCard",
     "link": "taiwan-mycard.html"
   },
   {
+    "name": "香港MyCard",
+    "link": "hongkong-mycard.html"
+  },
+  {
     "name": "香港 Steam 充值卡",
-    "link": "hksteam.html"
+    "link": "steam-card-hk-buy.html"
   },
   {
     "name": "日本PSN充值卡",
@@ -45,11 +45,11 @@
   },
   {
     "name": "王者榮耀",
-    "link": "wzry.html"
+    "link": "pvp.html"
   },
   {
     "name": "Ro仙境傳說世界之旅",
-    "link": "rosjzl.html"
+    "link": "roworld-gravity-topup.html"
   },
   {
     "name": "燕雲十六聲",
